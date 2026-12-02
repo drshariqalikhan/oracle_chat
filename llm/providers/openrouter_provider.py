@@ -1,4 +1,4 @@
-from openai import OpenAI
+import requests
 
 from .base import BaseProvider
 from ..exceptions import QuotaExceeded
@@ -9,15 +9,11 @@ class OpenRouterProvider(BaseProvider):
     def __init__(
         self,
         api_key: str,
-        model: str
+        model: str = "openrouter/free"
     ):
 
+        self.api_key = api_key
         self.model = model
-
-        self.client = OpenAI(
-            api_key=api_key,
-            base_url="https://openrouter.ai/api/v1"
-        )
 
     def generate(
         self,
@@ -28,22 +24,41 @@ class OpenRouterProvider(BaseProvider):
 
         try:
 
-            response = self.client.chat.completions.create(
-                model=self.model,
-                temperature=temperature,
-                messages=[
-                    {
-                        "role": "user",
-                        "content": prompt
-                    }
-                ]
+            response = requests.post(
+                "https://openrouter.ai/api/v1/responses",
+                headers={
+                    "Authorization":
+                    f"Bearer {self.api_key}",
+
+                    "Content-Type":
+                    "application/json"
+                },
+                json={
+                    "model": self.model,
+                    "input": prompt
+                },
+                timeout=180
             )
 
-            return (
-                response
-                .choices[0]
-                .message
-                .content
+            response.raise_for_status()
+
+            data = response.json()
+
+            print(
+                f"[OpenRouter] Model used: "
+                f"{data.get('model')}"
+            )
+
+            message = next(
+                item
+                for item in reversed(data["output"])
+                if item["type"] == "message"
+            )
+
+            return next(
+                part["text"]
+                for part in message["content"]
+                if part["type"] == "output_text"
             )
 
         except Exception as e:
@@ -51,9 +66,9 @@ class OpenRouterProvider(BaseProvider):
             msg = str(e).lower()
 
             if (
-                '429' in msg
-                or 'quota' in msg
-                or 'rate limit' in msg
+                "429" in msg
+                or "quota" in msg
+                or "rate limit" in msg
             ):
                 raise QuotaExceeded(str(e))
 

@@ -1,41 +1,23 @@
-
 providers:
 
   openrouter:
     enabled: true
     priority: 1
-
-    models:
-      - "deepseek/deepseek-chat-v3.1:free"
-      - "qwen/qwen3-coder:free"
-      - "qwen/qwen3-235b-a22b-thinking-2507:free"
-      - "moonshotai/kimi-k2:free"
+    model: "openrouter/free"
 
   gemini:
     enabled: true
     priority: 2
 
     models:
-      - "gemini-2.5-flash"
-      - "gemini-2.5-flash-lite"
+      - "gemini-3.1-flash-lite"
+      - "gemini-3.5-flash-lite"
 
   cloudflare:
-    enabled: true
-    priority: 3
-
-    models:
-      - "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
-      - "@cf/qwen/qwen1.5-14b-chat-awq"
-      - "@cf/mistral/mistral-7b-instruct-v0.2"
+    enabled: false
 
 routing:
 
   provider_failover: true
   model_failover: true
-
-  retry_count: 3
-
-  timeout_seconds: 120
-
-  structured_output_retries: 2
 
