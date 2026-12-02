@@ -1,7 +1,12 @@
-from .config import load_config
+from .config import (
+    load_config,
+    get_key
+)
 
-from .providers.ollama_provider import OllamaProvider
-from .providers.groq_provider import GroqProvider
+from .providers.openrouter_provider import OpenRouterProvider
+from .providers.gemini_provider import GeminiProvider
+from .providers.cloudflare_provider import CloudflareProvider
+
 
 class ProviderManager:
 
@@ -11,22 +16,47 @@ class ProviderManager:
 
         self.providers = []
 
-        if cfg["providers"]["ollama"]["enabled"]:
+        if cfg["providers"]["openrouter"]["enabled"]:
 
-            self.providers.append(
-                OllamaProvider(
-                    cfg["providers"]["ollama"]["host"],
-                    cfg["providers"]["ollama"]["model"]
+            for model in cfg["providers"]["openrouter"]["models"]:
+
+                self.providers.append(
+                    OpenRouterProvider(
+                        api_key=get_key(
+                            "OPENROUTER_API_KEY"
+                        ),
+                        model=model
+                    )
                 )
-            )
 
-        if cfg["providers"]["groq"]["enabled"]:
+        if cfg["providers"]["gemini"]["enabled"]:
 
-            self.providers.append(
-                GroqProvider(
-                    cfg["providers"]["groq"]["api_key"]
+            for model in cfg["providers"]["gemini"]["models"]:
+
+                self.providers.append(
+                    GeminiProvider(
+                        api_key=get_key(
+                            "GEMINI_API_KEY"
+                        ),
+                        model=model
+                    )
                 )
-            )
+
+        if cfg["providers"]["cloudflare"]["enabled"]:
+
+            for model in cfg["providers"]["cloudflare"]["models"]:
+
+                self.providers.append(
+                    CloudflareProvider(
+                        account_id=get_key(
+                            "CF_ACCOUNT_ID"
+                        ),
+                        api_token=get_key(
+                            "CF_API_TOKEN"
+                        ),
+                        model=model
+                    )
+                )
 
     def generate(
         self,
@@ -39,18 +69,17 @@ class ProviderManager:
         for provider in self.providers:
 
             try:
-
                 return provider.generate(
-                    prompt,
+                    prompt=prompt,
                     schema=schema
                 )
 
             except Exception as e:
 
+                last_error = e
+
                 print(
                     f"Provider failed: {e}"
                 )
-
-                last_error = e
 
         raise last_error
