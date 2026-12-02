@@ -1,7 +1,7 @@
 providers:
 
   openrouter:
-    enabled: true
+    enabled: false
     priority: 1
     model: "openrouter/free"
 
