@@ -16,19 +16,16 @@ PENDING_REVIEWS = {}     # { review_msg_id: { "chat_id": ..., "file_path": ..., 
 CHAT_AWAITING_FILE = {}  # { chat_id: review_msg_id }
 RECENT_FILES = {}        # { chat_id: { "file_id": ..., "file_name": ..., "time": ... } }
 
+# Create the bot instance globally so handlers can signal it to stop
+bot = PollingBot(client=client, router=router)
+
 
 # =============================================================================
 # Pipeline Function
 # =============================================================================
 
 def run_dummy_pipeline(user_text: str, chat_id: int) -> str:
-    """
-    Dummy Pipeline:
-    1. Receives raw user text.
-    2. Calculates metrics (word count, character count).
-    3. Writes structured output to a text file.
-    4. Returns the path of the generated file.
-    """
+    """Calculates metrics, writes report to file, and returns file path."""
     words = user_text.strip().split()
     word_count = len(words)
     char_count = len(user_text)
@@ -57,8 +54,10 @@ def run_dummy_pipeline(user_text: str, chat_id: int) -> str:
 
 def show_final_pipeline_output(chat_id: int, file_path: str, bot_client: TelegramClient, source: str = "approved"):
     """
-    Final step: Reads the finished file, prints it to the terminal,
-    and sends the final completed output back to the user.
+    Final step:
+    1. Reads and displays output in terminal.
+    2. Sends final file to user.
+    3. Stops the bot polling loop so the thread exits.
     """
     with open(file_path, "r", encoding="utf-8") as f:
         file_contents = f.read()
@@ -72,7 +71,7 @@ def show_final_pipeline_output(chat_id: int, file_path: str, bot_client: Telegra
     # Send the final document back to Telegram as official finished output
     bot_client.send_message(
         chat_id=chat_id,
-        text=f"🏁 **Pipeline Finished!** Here is the finalized output ({source}):",
+        text=f"🏁 **Pipeline Finished!** Here is the finalized output ({source}).\n*Bot is now shutting down.*",
         parse_mode="Markdown"
     )
     bot_client.send_document(
@@ -80,6 +79,12 @@ def show_final_pipeline_output(chat_id: int, file_path: str, bot_client: Telegra
         document=file_path,
         caption="Official finalized pipeline artifact."
     )
+
+    # -------------------------------------------------------------------------
+    # STOP POLLING AND FREE THE THREAD
+    # -------------------------------------------------------------------------
+    print("[SYSTEM] Pipeline workflow finished. Stopping bot polling engine...")
+    bot.stop()
 
 
 def download_telegram_file(file_id: str, destination_path: str):
@@ -180,9 +185,12 @@ def handle_messages(update: Update, bot_client: TelegramClient):
             del PENDING_REVIEWS[review_msg_id]
             bot_client.send_message(
                 chat_id=chat_id,
-                text="❌ **Pipeline output was rejected.** Run /start whenever you want to try again.",
+                text="❌ **Pipeline output was rejected.** Shutting down bot.",
                 parse_mode="Markdown"
             )
+            # Also stop polling on rejection if you want the pipeline process to terminate
+            print("[SYSTEM] Pipeline was rejected. Stopping bot polling engine...")
+            bot.stop()
             return
 
         # Option C: User submits their edit
@@ -240,9 +248,13 @@ def handle_messages(update: Update, bot_client: TelegramClient):
 
 
 if __name__ == "__main__":
-    bot = PollingBot(client=client, router=router)
     print("=" * 60)
     print("Pipeline Bot is running!")
     print("Open Telegram, message your bot, and send /start to begin.")
     print("=" * 60)
+    
+    # This call blocks execution until bot.stop() is triggered
     bot.run()
+
+    # The code below only runs once bot.stop() is called
+    print("\n[SUCCESS] bot.run() returned. Polling loop has ended, thread is freed, and script exits cleanly.")
