@@ -65,5 +65,5 @@ if __name__ == "__main__":
     # manual pause threshold is often unnecessary, 
     # but we keep the structure for flexibility.
     args = parser.parse_args()
-    ###
+    
     split_video(args.video, args.dir, 0)
