@@ -1,4 +1,8 @@
-Recap video generator
+Recap video generator 
+
+source pipeline/bin/activate
+pip freeze > requirements.txt
+pip install -r requirements.txt
 
 steps:
 1. download high quality youtube video [done]
