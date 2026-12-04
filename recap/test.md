@@ -1,4 +1,4 @@
-Recap video generator #####
+Recap video generator #########
 
 source pipeline/bin/activate
 pip freeze > requirements.txt
