@@ -1,0 +1,5282 @@
+{
+  "source_video": "downloads/hunting_vid.mp4",
+  "source_duration_sec": 342.587,
+  "total_clips": 38,
+  "clips": [
+    {
+      "clip_id": "clip_001",
+      "clip_path": "output_semantic/semantic_scene_001.mp4",
+      "source_start_sec": 0.0,
+      "source_end_sec": 10.75,
+      "duration_sec": 10.75,
+      "word_index_range": [
+        0,
+        26
+      ],
+      "semantic_group_text": "Season 1 of The Hunting Wives introduces Sophie O'Neal, who abruptly moves from Boston, Massachusetts, to Maplebrook, Texas with her husband, Graham, and young son, Jack.",
+      "small_transcript": "Season one of The Hunting Wives introduces Sophie O'Neill, who abruptly moves from Boston, Massachusetts to Maple Brook, Texas with her husband Graham and young son Jack.",
+      "medium_words": [
+        {
+          "word": "Season",
+          "start": 0.0,
+          "end": 0.4
+        },
+        {
+          "word": "one",
+          "start": 0.4,
+          "end": 0.74
+        },
+        {
+          "word": "of",
+          "start": 0.74,
+          "end": 0.94
+        },
+        {
+          "word": "The",
+          "start": 0.94,
+          "end": 1.1
+        },
+        {
+          "word": "Hunting",
+          "start": 1.1,
+          "end": 1.32
+        },
+        {
+          "word": "Wives",
+          "start": 1.32,
+          "end": 1.88
+        },
+        {
+          "word": "introduces",
+          "start": 1.88,
+          "end": 2.42
+        },
+        {
+          "word": "Sophie",
+          "start": 2.42,
+          "end": 2.86
+        },
+        {
+          "word": "O",
+          "start": 2.86,
+          "end": 3.14
+        },
+        {
+          "word": "'Neill,",
+          "start": 3.14,
+          "end": 3.6
+        },
+        {
+          "word": "who",
+          "start": 3.82,
+          "end": 3.84
+        },
+        {
+          "word": "abruptly",
+          "start": 3.84,
+          "end": 4.26
+        },
+        {
+          "word": "moves",
+          "start": 4.26,
+          "end": 4.58
+        },
+        {
+          "word": "from",
+          "start": 4.58,
+          "end": 4.84
+        },
+        {
+          "word": "Boston,",
+          "start": 4.84,
+          "end": 5.24
+        },
+        {
+          "word": "Massachusetts",
+          "start": 5.38,
+          "end": 5.9
+        },
+        {
+          "word": "to",
+          "start": 5.9,
+          "end": 6.34
+        },
+        {
+          "word": "Maple",
+          "start": 6.34,
+          "end": 6.66
+        },
+        {
+          "word": "Brook,",
+          "start": 6.66,
+          "end": 6.96
+        },
+        {
+          "word": "Texas",
+          "start": 7.04,
+          "end": 7.42
+        },
+        {
+          "word": "with",
+          "start": 7.42,
+          "end": 7.78
+        },
+        {
+          "word": "her",
+          "start": 7.78,
+          "end": 7.92
+        },
+        {
+          "word": "husband",
+          "start": 7.92,
+          "end": 8.18
+        },
+        {
+          "word": "Graham",
+          "start": 8.18,
+          "end": 8.68
+        },
+        {
+          "word": "and",
+          "start": 8.68,
+          "end": 9.14
+        },
+        {
+          "word": "young",
+          "start": 9.14,
+          "end": 9.42
+        },
+        {
+          "word": "son",
+          "start": 9.42,
+          "end": 9.86
+        },
+        {
+          "word": "Jack.",
+          "start": 9.86,
+          "end": 10.34
+        }
+      ]
+    },
+    {
+      "clip_id": "clip_002",
+      "clip_path": "output_semantic/semantic_scene_002.mp4",
+      "source_start_sec": 10.75,
+      "source_end_sec": 18.56,
+      "duration_sec": 7.81,
+      "word_index_range": [
+        27,
+        46
+      ],
+      "semantic_group_text": "While there, Sophie immediately becomes captivated by Margot, the wife of Graham's new boss, O'El-Tai-Coon, Jen Banks.",
+      "small_transcript": "While there, Sophie immediately becomes captivated by Margo, the wife of Graham's new boss, oil tycoon Jed Banks.",
+      "medium_words": [
+        {
+          "word": "While",
+          "start": 0.0,
+          "end": 0.2
+        },
+        {
+          "word": "there,",
+          "start": 0.2,
+          "end": 0.48
+        },
+        {
+          "word": "Sophie",
+          "start": 0.64,
+          "end": 0.88
+        },
+        {
+          "word": "immediately",
+          "start": 0.88,
+          "end": 1.3
+        },
+        {
+          "word": "becomes",
+          "start": 1.3,
+          "end": 1.78
+        },
+        {
+          "word": "captivated",
+          "start": 1.78,
+          "end": 2.44
+        },
+        {
+          "word": "by",
+          "start": 2.44,
+          "end": 2.66
+        },
+        {
+          "word": "Margo,",
+          "start": 2.66,
+          "end": 3.24
+        },
+        {
+          "word": "the",
+          "start": 3.5,
+          "end": 3.56
+        },
+        {
+          "word": "wife",
+          "start": 3.56,
+          "end": 3.8
+        },
+        {
+          "word": "of",
+          "start": 3.8,
+          "end": 4.0
+        },
+        {
+          "word": "Graham's",
+          "start": 4.0,
+          "end": 4.5
+        },
+        {
+          "word": "new",
+          "start": 4.5,
+          "end": 4.64
+        },
+        {
+          "word": "boss,",
+          "start": 4.64,
+          "end": 5.02
+        },
+        {
+          "word": "oil",
+          "start": 5.38,
+          "end": 5.54
+        },
+        {
+          "word": "tycoon",
+          "start": 5.54,
+          "end": 6.3
+        },
+        {
+          "word": "Jed",
+          "start": 6.3,
+          "end": 6.76
+        },
+        {
+          "word": "Banks.",
+          "start": 6.76,
+          "end": 7.32
+        }
+      ]
+    },
+    {
+      "clip_id": "clip_003",
+      "clip_path": "output_semantic/semantic_scene_003.mp4",
+      "source_start_sec": 18.56,
+      "source_end_sec": 24.8,
+      "duration_sec": 6.24,
+      "word_index_range": [
+        47,
+        67
+      ],
+      "semantic_group_text": "Margot is the leader of an elite group of socialites known as The Hunting Wives, and invites Sophie to join them.",
+      "small_transcript": "Margo is the leader of an elite group of socialites known as the Hunting Lives, and invites Sophie to join them.",
+      "medium_words": [
+        {
+          "word": "Margo",
+          "start": 0.0,
+          "end": 0.36
+        },
+        {
+          "word": "is",
+          "start": 0.36,
+          "end": 0.62
+        },
+        {
+          "word": "the",
+          "start": 0.62,
+          "end": 0.78
+        },
+        {
+          "word": "leader",
+          "start": 0.78,
+          "end": 0.96
+        },
+        {
+          "word": "of",
+          "start": 0.96,
+          "end": 1.14
+        },
+        {
+          "word": "an",
+          "start": 1.14,
+          "end": 1.22
+        },
+        {
+          "word": "elite",
+          "start": 1.22,
+          "end": 1.44
+        },
+        {
+          "word": "group",
+          "start": 1.44,
+          "end": 1.68
+        },
+        {
+          "word": "of",
+          "start": 1.68,
+          "end": 1.84
+        },
+        {
+          "word": "socialites",
+          "start": 1.84,
+          "end": 2.4
+        },
+        {
+          "word": "known",
+          "start": 2.4,
+          "end": 2.64
+        },
+        {
+          "word": "as",
+          "start": 2.64,
+          "end": 2.9
+        },
+        {
+          "word": "the",
+          "start": 2.9,
+          "end": 3.06
+        },
+        {
+          "word": "Hunting",
+          "start": 3.06,
+          "end": 3.3
+        },
+        {
+          "word": "Lives,",
+          "start": 3.3,
+          "end": 3.94
+        },
+        {
+          "word": "and",
+          "start": 4.0,
+          "end": 4.18
+        },
+        {
+          "word": "invites",
+          "start": 4.18,
+          "end": 4.52
+        },
+        {
+          "word": "Sophie",
+          "start": 4.52,
+          "end": 4.96
+        },
+        {
+          "word": "to",
+          "start": 4.96,
+          "end": 5.38
+        },
+        {
+          "word": "join",
+          "start": 5.38,
+          "end": 5.76
+        },
+        {
+          "word": "them.",
+          "start": 5.76,
+          "end": 6.04
+        }
+      ]
+    },
+    {
+      "clip_id": "clip_004",
+      "clip_path": "output_semantic/semantic_scene_004.mp4",
+      "source_start_sec": 24.8,
+      "source_end_sec": 34.96,
+      "duration_sec": 10.16,
+      "word_index_range": [
+        68,
+        97
+      ],
+      "semantic_group_text": "As Sophie bonds further with Margot, she confesses that her family's move was prompted by her getting a DUI, and now Graham no longer allows her to drink or drive.",
+      "small_transcript": "As Sophie bonds further with Margot, she confesses that her family's move was prompted by her getting a DUI and now Graham no longer allows her to drink or drive.",
+      "medium_words": [
+        {
+          "word": "As",
+          "start": 0.0,
+          "end": 0.38
+        },
+        {
+          "word": "Sophie",
+          "start": 0.38,
+          "end": 0.72
+        },
+        {
+          "word": "bonds",
+          "start": 0.72,
+          "end": 1.08
+        },
+        {
+          "word": "further",
+          "start": 1.08,
+          "end": 1.4
+        },
+        {
+          "word": "with",
+          "start": 1.4,
+          "end": 1.74
+        },
+        {
+          "word": "Margot,",
+          "start": 1.74,
+          "end": 2.26
+        },
+        {
+          "word": "she",
+          "start": 2.48,
+          "end": 2.6
+        },
+        {
+          "word": "confesses",
+          "start": 2.6,
+          "end": 3.06
+        },
+        {
+          "word": "that",
+          "start": 3.06,
+          "end": 3.16
+        },
+        {
+          "word": "her",
+          "start": 3.16,
+          "end": 3.26
+        },
+        {
+          "word": "family's",
+          "start": 3.26,
+          "end": 3.68
+        },
+        {
+          "word": "move",
+          "start": 3.68,
+          "end": 3.86
+        },
+        {
+          "word": "was",
+          "start": 3.86,
+          "end": 4.04
+        },
+        {
+          "word": "prompted",
+          "start": 4.04,
+          "end": 4.4
+        },
+        {
+          "word": "by",
+          "start": 4.4,
+          "end": 4.64
+        },
+        {
+          "word": "her",
+          "start": 4.64,
+          "end": 4.78
+        },
+        {
+          "word": "getting",
+          "start": 4.78,
+          "end": 5.02
+        },
+        {
+          "word": "a",
+          "start": 5.02,
+          "end": 5.2
+        },
+        {
+          "word": "DUI",
+          "start": 5.2,
+          "end": 5.94
+        },
+        {
+          "word": "and",
+          "start": 5.94,
+          "end": 6.42
+        },
+        {
+          "word": "now",
+          "start": 6.42,
+          "end": 6.74
+        },
+        {
+          "word": "Graham",
+          "start": 6.74,
+          "end": 7.08
+        },
+        {
+          "word": "no",
+          "start": 7.08,
+          "end": 7.32
+        },
+        {
+          "word": "longer",
+          "start": 7.32,
+          "end": 7.56
+        },
+        {
+          "word": "allows",
+          "start": 7.56,
+          "end": 7.94
+        },
+        {
+          "word": "her",
+          "start": 7.94,
+          "end": 8.14
+        },
+        {
+          "word": "to",
+          "start": 8.14,
+          "end": 8.26
+        },
+        {
+          "word": "drink",
+          "start": 8.26,
+          "end": 8.68
+        },
+        {
+          "word": "or",
+          "start": 8.68,
+          "end": 9.16
+        },
+        {
+          "word": "drive.",
+          "start": 9.16,
+          "end": 9.74
+        }
+      ]
+    },
+    {
+      "clip_id": "clip_005",
+      "clip_path": "output_semantic/semantic_scene_005.mp4",
+      "source_start_sec": 34.96,
+      "source_end_sec": 39.25,
+      "duration_sec": 4.29,
+      "word_index_range": [
+        98,
+        110
+      ],
+      "semantic_group_text": "Margot encourages Sophie to disobey her husband and let go of her past.",
+      "small_transcript": "Margot encourages Sophie to disobey her husband and let go of her past.",
+      "medium_words": [
+        {
+          "word": "Margot",
+          "start": 0.0,
+          "end": 0.34
+        },
+        {
+          "word": "encourages",
+          "start": 0.34,
+          "end": 0.7
+        },
+        {
+          "word": "Sophie",
+          "start": 0.7,
+          "end": 1.18
+        },
+        {
+          "word": "to",
+          "start": 1.18,
+          "end": 1.42
+        },
+        {
+          "word": "disobey",
+          "start": 1.42,
+          "end": 1.92
+        },
+        {
+          "word": "her",
+          "start": 1.92,
+          "end": 2.12
+        },
+        {
+          "word": "husband",
+          "start": 2.12,
+          "end": 2.38
+        },
+        {
+          "word": "and",
+          "start": 2.38,
+          "end": 2.76
+        },
+        {
+          "word": "let",
+          "start": 2.76,
+          "end": 3.08
+        },
+        {
+          "word": "go",
+          "start": 3.08,
+          "end": 3.3
+        },
+        {
+          "word": "of",
+          "start": 3.3,
+          "end": 3.44
+        },
+        {
+          "word": "her",
+          "start": 3.44,
+          "end": 3.5
+        },
+        {
+          "word": "past.",
+          "start": 3.5,
+          "end": 3.86
+        }
+      ]
+    },
+    {
+      "clip_id": "clip_006",
+      "clip_path": "output_semantic/semantic_scene_006.mp4",
+      "source_start_sec": 39.25,
+      "source_end_sec": 46.63,
+      "duration_sec": 7.38,
+      "word_index_range": [
+        111,
+        134
+      ],
+      "semantic_group_text": "Then confesses her own secret that she and Jen have an arrangement in their marriage that allows them both to sleep with other women.",
+      "small_transcript": "confesses her own secret that she and Jed have an arrangement in their marriage that allows them both to sleep with other women.",
+      "medium_words": [
+        {
+          "word": "confesses",
+          "start": 0.0,
+          "end": 0.64
+        },
+        {
+          "word": "her",
+          "start": 0.64,
+          "end": 0.78
+        },
+        {
+          "word": "own",
+          "start": 0.78,
+          "end": 0.98
+        },
+        {
+          "word": "secret",
+          "start": 0.98,
+          "end": 1.38
+        },
+        {
+          "word": "that",
+          "start": 1.38,
+          "end": 1.66
+        },
+        {
+          "word": "she",
+          "start": 1.66,
+          "end": 1.88
+        },
+        {
+          "word": "and",
+          "start": 1.88,
+          "end": 2.02
+        },
+        {
+          "word": "Jed",
+          "start": 2.02,
+          "end": 2.2
+        },
+        {
+          "word": "have",
+          "start": 2.2,
+          "end": 2.48
+        },
+        {
+          "word": "an",
+          "start": 2.48,
+          "end": 2.56
+        },
+        {
+          "word": "arrangement",
+          "start": 2.56,
+          "end": 2.92
+        },
+        {
+          "word": "in",
+          "start": 2.92,
+          "end": 3.2
+        },
+        {
+          "word": "their",
+          "start": 3.2,
+          "end": 3.36
+        },
+        {
+          "word": "marriage",
+          "start": 3.36,
+          "end": 3.78
+        },
+        {
+          "word": "that",
+          "start": 3.78,
+          "end": 4.18
+        },
+        {
+          "word": "allows",
+          "start": 4.18,
+          "end": 4.48
+        },
+        {
+          "word": "them",
+          "start": 4.48,
+          "end": 4.76
+        },
+        {
+          "word": "both",
+          "start": 4.76,
+          "end": 5.16
+        },
+        {
+          "word": "to",
+          "start": 5.16,
+          "end": 5.56
+        },
+        {
+          "word": "sleep",
+          "start": 5.56,
+          "end": 5.86
+        },
+        {
+          "word": "with",
+          "start": 5.86,
+          "end": 6.14
+        },
+        {
+          "word": "other",
+          "start": 6.14,
+          "end": 6.46
+        },
+        {
+          "word": "women.",
+          "start": 6.46,
+          "end": 6.98
+        }
+      ]
+    },
+    {
+      "clip_id": "clip_007",
+      "clip_path": "output_semantic/semantic_scene_007.mp4",
+      "source_start_sec": 46.63,
+      "source_end_sec": 53.2,
+      "duration_sec": 6.57,
+      "word_index_range": [
+        135,
+        154
+      ],
+      "semantic_group_text": "Fellow hunting wife, Kelly begins to grow jealous of Sophie as she is having her own secret affair with Margot.",
+      "small_transcript": "Fellow hunting wife Callie begins to grow jealous of Sophie as she is having her own secret affair with Margo.",
+      "medium_words": [
+        {
+          "word": "Fellow",
+          "start": 0.0,
+          "end": 0.26
+        },
+        {
+          "word": "hunting",
+          "start": 0.26,
+          "end": 0.58
+        },
+        {
+          "word": "wife",
+          "start": 0.58,
+          "end": 0.88
+        },
+        {
+          "word": "Callie",
+          "start": 0.88,
+          "end": 1.42
+        },
+        {
+          "word": "begins",
+          "start": 1.42,
+          "end": 1.7
+        },
+        {
+          "word": "to",
+          "start": 1.7,
+          "end": 1.9
+        },
+        {
+          "word": "grow",
+          "start": 1.9,
+          "end": 2.06
+        },
+        {
+          "word": "jealous",
+          "start": 2.06,
+          "end": 2.44
+        },
+        {
+          "word": "of",
+          "start": 2.44,
+          "end": 2.6
+        },
+        {
+          "word": "Sophie",
+          "start": 2.6,
+          "end": 3.04
+        },
+        {
+          "word": "as",
+          "start": 3.04,
+          "end": 3.44
+        },
+        {
+          "word": "she",
+          "start": 3.44,
+          "end": 3.7
+        },
+        {
+          "word": "is",
+          "start": 3.7,
+          "end": 3.84
+        },
+        {
+          "word": "having",
+          "start": 3.84,
+          "end": 4.1
+        },
+        {
+          "word": "her",
+          "start": 4.1,
+          "end": 4.34
+        },
+        {
+          "word": "own",
+          "start": 4.34,
+          "end": 4.48
+        },
+        {
+          "word": "secret",
+          "start": 4.48,
+          "end": 4.86
+        },
+        {
+          "word": "affair",
+          "start": 4.86,
+          "end": 5.26
+        },
+        {
+          "word": "with",
+          "start": 5.26,
+          "end": 5.7
+        },
+        {
+          "word": "Margo.",
+          "start": 5.7,
+          "end": 6.28
+        }
+      ]
+    },
+    {
+      "clip_id": "clip_008",
+      "clip_path": "output_semantic/semantic_scene_008.mp4",
+      "source_start_sec": 53.2,
+      "source_end_sec": 65.42,
+      "duration_sec": 12.22,
+      "word_index_range": [
+        155,
+        193
+      ],
+      "semantic_group_text": "She tasks her husband, Sheriff Johnny, to dig up dirt on Sophie, then reveals to the other hunting wives that not only had Sophie gotten a DUI, but it had also resulted in the death of an innocent pedestrian.",
+      "small_transcript": "She tasks her husband Sheriff Johnny to dig up dirt on Sophie, then reveals to the other hunting wives that not only had Sophie gotten a DUI, but it had also resulted in the death of an innocent pedestrian.",
+      "medium_words": [
+        {
+          "word": "She",
+          "start": 0.0,
+          "end": 0.3
+        },
+        {
+          "word": "tasks",
+          "start": 0.3,
+          "end": 0.72
+        },
+        {
+          "word": "her",
+          "start": 0.72,
+          "end": 0.96
+        },
+        {
+          "word": "husband",
+          "start": 0.96,
+          "end": 1.28
+        },
+        {
+          "word": "Sheriff",
+          "start": 1.28,
+          "end": 1.66
+        },
+        {
+          "word": "Johnny",
+          "start": 1.66,
+          "end": 2.1
+        },
+        {
+          "word": "to",
+          "start": 2.1,
+          "end": 2.4
+        },
+        {
+          "word": "dig",
+          "start": 2.4,
+          "end": 2.68
+        },
+        {
+          "word": "up",
+          "start": 2.68,
+          "end": 2.82
+        },
+        {
+          "word": "dirt",
+          "start": 2.82,
+          "end": 3.08
+        },
+        {
+          "word": "on",
+          "start": 3.08,
+          "end": 3.3
+        },
+        {
+          "word": "Sophie,",
+          "start": 3.3,
+          "end": 3.76
+        },
+        {
+          "word": "then",
+          "start": 4.08,
+          "end": 4.18
+        },
+        {
+          "word": "reveals",
+          "start": 4.18,
+          "end": 4.46
+        },
+        {
+          "word": "to",
+          "start": 4.46,
+          "end": 4.7
+        },
+        {
+          "word": "the",
+          "start": 4.7,
+          "end": 4.84
+        },
+        {
+          "word": "other",
+          "start": 4.84,
+          "end": 5.0
+        },
+        {
+          "word": "hunting",
+          "start": 5.0,
+          "end": 5.24
+        },
+        {
+          "word": "wives",
+          "start": 5.24,
+          "end": 5.72
+        },
+        {
+          "word": "that",
+          "start": 5.72,
+          "end": 6.06
+        },
+        {
+          "word": "not",
+          "start": 6.06,
+          "end": 6.22
+        },
+        {
+          "word": "only",
+          "start": 6.22,
+          "end": 6.52
+        },
+        {
+          "word": "had",
+          "start": 6.52,
+          "end": 6.78
+        },
+        {
+          "word": "Sophie",
+          "start": 6.78,
+          "end": 7.14
+        },
+        {
+          "word": "gotten",
+          "start": 7.14,
+          "end": 7.46
+        },
+        {
+          "word": "a",
+          "start": 7.46,
+          "end": 7.6
+        },
+        {
+          "word": "DUI,",
+          "start": 7.6,
+          "end": 8.32
+        },
+        {
+          "word": "but",
+          "start": 8.52,
+          "end": 8.68
+        },
+        {
+          "word": "it",
+          "start": 8.68,
+          "end": 8.84
+        },
+        {
+          "word": "had",
+          "start": 8.84,
+          "end": 8.94
+        },
+        {
+          "word": "also",
+          "start": 8.94,
+          "end": 9.26
+        },
+        {
+          "word": "resulted",
+          "start": 9.26,
+          "end": 9.74
+        },
+        {
+          "word": "in",
+          "start": 9.74,
+          "end": 10.0
+        },
+        {
+          "word": "the",
+          "start": 10.0,
+          "end": 10.1
+        },
+        {
+          "word": "death",
+          "start": 10.1,
+          "end": 10.44
+        },
+        {
+          "word": "of",
+          "start": 10.44,
+          "end": 10.7
+        },
+        {
+          "word": "an",
+          "start": 10.7,
+          "end": 10.82
+        },
+        {
+          "word": "innocent",
+          "start": 10.82,
+          "end": 11.18
+        },
+        {
+          "word": "pedestrian.",
+          "start": 11.18,
+          "end": 11.52
+        }
+      ]
+    },
+    {
+      "clip_id": "clip_009",
+      "clip_path": "output_semantic/semantic_scene_009.mp4",
+      "source_start_sec": 65.42,
+      "source_end_sec": 71.65,
+      "duration_sec": 6.23,
+      "word_index_range": [
+        194,
+        207
+      ],
+      "semantic_group_text": "In turn, Margot rebukes Kelly and comforted Sophie, bringing the women even closer together.",
+      "small_transcript": "In turn, Margot rebukes Callie and comfort Sophie, bringing the women even closer together.",
+      "medium_words": [
+        {
+          "word": "In",
+          "start": 0.0,
+          "end": 0.34
+        },
+        {
+          "word": "turn,",
+          "start": 0.34,
+          "end": 0.66
+        },
+        {
+          "word": "Margot",
+          "start": 0.76,
+          "end": 1.1
+        },
+        {
+          "word": "rebukes",
+          "start": 1.1,
+          "end": 1.68
+        },
+        {
+          "word": "Callie",
+          "start": 1.68,
+          "end": 2.2
+        },
+        {
+          "word": "and",
+          "start": 2.2,
+          "end": 2.34
+        },
+        {
+          "word": "comfort",
+          "start": 2.34,
+          "end": 2.7
+        },
+        {
+          "word": "Sophie,",
+          "start": 2.7,
+          "end": 3.3
+        },
+        {
+          "word": "bringing",
+          "start": 3.68,
+          "end": 3.9
+        },
+        {
+          "word": "the",
+          "start": 3.9,
+          "end": 4.14
+        },
+        {
+          "word": "women",
+          "start": 4.14,
+          "end": 4.36
+        },
+        {
+          "word": "even",
+          "start": 4.36,
+          "end": 4.68
+        },
+        {
+          "word": "closer",
+          "start": 4.68,
+          "end": 5.26
+        },
+        {
+          "word": "together.",
+          "start": 5.26,
+          "end": 5.76
+        }
+      ]
+    },
+    {
+      "clip_id": "clip_010",
+      "clip_path": "output_semantic/semantic_scene_010.mp4",
+      "source_start_sec": 71.65,
+      "source_end_sec": 80.06,
+      "duration_sec": 8.41,
+      "word_index_range": [
+        208,
+        228
+      ],
+      "semantic_group_text": "As Margot teaches Sophie about the Texan lifestyle, including how to shoot a rifle, Sophie's inspired to buy herself a handgun.",
+      "small_transcript": "As Margot teaches Sophie about the Texan lifestyle, including how to shoot a rifle, Sophie is inspired to buy herself a handgun.",
+      "medium_words": [
+        {
+          "word": "As",
+          "start": 0.0,
+          "end": 0.2
+        },
+        {
+          "word": "Margot",
+          "start": 0.2,
+          "end": 0.6
+        },
+        {
+          "word": "teaches",
+          "start": 0.6,
+          "end": 0.92
+        },
+        {
+          "word": "Sophie",
+          "start": 0.92,
+          "end": 1.36
+        },
+        {
+          "word": "about",
+          "start": 1.36,
+          "end": 1.7
+        },
+        {
+          "word": "the",
+          "start": 1.7,
+          "end": 1.9
+        },
+        {
+          "word": "Texan",
+          "start": 1.9,
+          "end": 2.32
+        },
+        {
+          "word": "lifestyle,",
+          "start": 2.32,
+          "end": 2.84
+        },
+        {
+          "word": "including",
+          "start": 3.2,
+          "end": 3.48
+        },
+        {
+          "word": "how",
+          "start": 3.48,
+          "end": 3.82
+        },
+        {
+          "word": "to",
+          "start": 3.82,
+          "end": 3.92
+        },
+        {
+          "word": "shoot",
+          "start": 3.92,
+          "end": 4.14
+        },
+        {
+          "word": "a",
+          "start": 4.14,
+          "end": 4.22
+        },
+        {
+          "word": "rifle,",
+          "start": 4.22,
+          "end": 4.62
+        },
+        {
+          "word": "Sophie",
+          "start": 4.98,
+          "end": 5.32
+        },
+        {
+          "word": "is",
+          "start": 5.32,
+          "end": 5.5
+        },
+        {
+          "word": "inspired",
+          "start": 5.5,
+          "end": 6.0
+        },
+        {
+          "word": "to",
+          "start": 6.0,
+          "end": 6.42
+        },
+        {
+          "word": "buy",
+          "start": 6.42,
+          "end": 6.68
+        },
+        {
+          "word": "herself",
+          "start": 6.68,
+          "end": 7.2
+        },
+        {
+          "word": "a",
+          "start": 7.2,
+          "end": 7.52
+        },
+        {
+          "word": "handgun.",
+          "start": 7.52,
+          "end": 8.18
+        }
+      ]
+    },
+    {
+      "clip_id": "clip_011",
+      "clip_path": "output_semantic/semantic_scene_011.mp4",
+      "source_start_sec": 80.06,
+      "source_end_sec": 84.51,
+      "duration_sec": 4.45,
+      "word_index_range": [
+        229,
+        239
+      ],
+      "semantic_group_text": "Another hunting wife, Jill, is married to mega-church Reverend Clint.",
+      "small_transcript": "Another hunting wife Jill is married to megachurch Reverend Clint",
+      "medium_words": [
+        {
+          "word": "Another",
+          "start": 0.0,
+          "end": 0.46
+        },
+        {
+          "word": "hunting",
+          "start": 0.46,
+          "end": 0.8
+        },
+        {
+          "word": "wife",
+          "start": 0.8,
+          "end": 1.16
+        },
+        {
+          "word": "Jill",
+          "start": 1.16,
+          "end": 1.58
+        },
+        {
+          "word": "is",
+          "start": 1.58,
+          "end": 1.92
+        },
+        {
+          "word": "married",
+          "start": 1.92,
+          "end": 2.22
+        },
+        {
+          "word": "to",
+          "start": 2.22,
+          "end": 2.5
+        },
+        {
+          "word": "megachurch",
+          "start": 2.5,
+          "end": 3.12
+        },
+        {
+          "word": "Reverend",
+          "start": 3.12,
+          "end": 3.54
+        },
+        {
+          "word": "Clint",
+          "start": 3.54,
+          "end": 4.0
+        }
+      ]
+    },
+    {
+      "clip_id": "clip_012",
+      "clip_path": "output_semantic/semantic_scene_012.mp4",
+      "source_start_sec": 84.51,
+      "source_end_sec": 92.45,
+      "duration_sec": 7.94,
+      "word_index_range": [
+        240,
+        261
+      ],
+      "semantic_group_text": "When their teenage son Brad begins a relationship with a classmate named Abby, Jill disapproves due to her family's working class status.",
+      "small_transcript": "When their teenage son, Brad, begins a relationship with a classmate named Abby, Jill disapproves due to her family's working class status.",
+      "medium_words": [
+        {
+          "word": "When",
+          "start": 0.0,
+          "end": 0.2
+        },
+        {
+          "word": "their",
+          "start": 0.2,
+          "end": 0.44
+        },
+        {
+          "word": "teenage",
+          "start": 0.44,
+          "end": 0.74
+        },
+        {
+          "word": "son,",
+          "start": 0.74,
+          "end": 1.14
+        },
+        {
+          "word": "Brad,",
+          "start": 1.18,
+          "end": 1.4
+        },
+        {
+          "word": "begins",
+          "start": 1.56,
+          "end": 1.8
+        },
+        {
+          "word": "a",
+          "start": 1.8,
+          "end": 1.94
+        },
+        {
+          "word": "relationship",
+          "start": 1.94,
+          "end": 2.52
+        },
+        {
+          "word": "with",
+          "start": 2.52,
+          "end": 2.78
+        },
+        {
+          "word": "a",
+          "start": 2.78,
+          "end": 2.86
+        },
+        {
+          "word": "classmate",
+          "start": 2.86,
+          "end": 3.34
+        },
+        {
+          "word": "named",
+          "start": 3.34,
+          "end": 3.6
+        },
+        {
+          "word": "Abby,",
+          "start": 3.6,
+          "end": 4.04
+        },
+        {
+          "word": "Jill",
+          "start": 4.42,
+          "end": 4.54
+        },
+        {
+          "word": "disapproves",
+          "start": 4.54,
+          "end": 5.38
+        },
+        {
+          "word": "due",
+          "start": 5.38,
+          "end": 5.52
+        },
+        {
+          "word": "to",
+          "start": 5.52,
+          "end": 5.64
+        },
+        {
+          "word": "her",
+          "start": 5.64,
+          "end": 5.82
+        },
+        {
+          "word": "family's",
+          "start": 5.82,
+          "end": 6.38
+        },
+        {
+          "word": "working",
+          "start": 6.38,
+          "end": 6.64
+        },
+        {
+          "word": "class",
+          "start": 6.64,
+          "end": 6.98
+        },
+        {
+          "word": "status.",
+          "start": 6.98,
+          "end": 7.54
+        }
+      ]
+    },
+    {
+      "clip_id": "clip_013",
+      "clip_path": "output_semantic/semantic_scene_013.mp4",
+      "source_start_sec": 92.45,
+      "source_end_sec": 102.08,
+      "duration_sec": 9.63,
+      "word_index_range": [
+        262,
+        288
+      ],
+      "semantic_group_text": "Unbeknownst to both Jill and Abby is that Brad is also having a secret affair with his mother's friend Margot, which Sophie accidentally uncovers but keeps secret.",
+      "small_transcript": "Unbeknownst to both Jill and Abby is that Brad is also having a secret affair with his mother's friend Margot, which Sophie accidentally uncovers but keeps secrets.",
+      "medium_words": [
+        {
+          "word": "Unbeknownst",
+          "start": 0.0,
+          "end": 0.58
+        },
+        {
+          "word": "to",
+          "start": 0.58,
+          "end": 0.7
+        },
+        {
+          "word": "both",
+          "start": 0.7,
+          "end": 0.94
+        },
+        {
+          "word": "Jill",
+          "start": 0.94,
+          "end": 1.28
+        },
+        {
+          "word": "and",
+          "start": 1.28,
+          "end": 1.46
+        },
+        {
+          "word": "Abby",
+          "start": 1.46,
+          "end": 1.76
+        },
+        {
+          "word": "is",
+          "start": 1.76,
+          "end": 2.02
+        },
+        {
+          "word": "that",
+          "start": 2.02,
+          "end": 2.2
+        },
+        {
+          "word": "Brad",
+          "start": 2.2,
+          "end": 2.42
+        },
+        {
+          "word": "is",
+          "start": 2.42,
+          "end": 2.62
+        },
+        {
+          "word": "also",
+          "start": 2.62,
+          "end": 2.88
+        },
+        {
+          "word": "having",
+          "start": 2.88,
+          "end": 3.2
+        },
+        {
+          "word": "a",
+          "start": 3.2,
+          "end": 3.38
+        },
+        {
+          "word": "secret",
+          "start": 3.38,
+          "end": 3.68
+        },
+        {
+          "word": "affair",
+          "start": 3.68,
+          "end": 3.98
+        },
+        {
+          "word": "with",
+          "start": 3.98,
+          "end": 4.26
+        },
+        {
+          "word": "his",
+          "start": 4.26,
+          "end": 4.38
+        },
+        {
+          "word": "mother's",
+          "start": 4.38,
+          "end": 4.8
+        },
+        {
+          "word": "friend",
+          "start": 4.8,
+          "end": 4.98
+        },
+        {
+          "word": "Margot,",
+          "start": 4.98,
+          "end": 5.56
+        },
+        {
+          "word": "which",
+          "start": 5.86,
+          "end": 6.08
+        },
+        {
+          "word": "Sophie",
+          "start": 6.08,
+          "end": 6.54
+        },
+        {
+          "word": "accidentally",
+          "start": 6.54,
+          "end": 7.18
+        },
+        {
+          "word": "uncovers",
+          "start": 7.18,
+          "end": 8.04
+        },
+        {
+          "word": "but",
+          "start": 8.04,
+          "end": 8.36
+        },
+        {
+          "word": "keeps",
+          "start": 8.36,
+          "end": 8.72
+        },
+        {
+          "word": "secrets.",
+          "start": 8.72,
+          "end": 9.3
+        }
+      ]
+    },
+    {
+      "clip_id": "clip_014",
+      "clip_path": "output_semantic/semantic_scene_014.mp4",
+      "source_start_sec": 102.08,
+      "source_end_sec": 115.78,
+      "duration_sec": 13.7,
+      "word_index_range": [
+        289,
+        326
+      ],
+      "semantic_group_text": "When Jen announces his intention to run for governor of Texas, Margot gets to work cleaning up her various potential scandals, including paying off her poor trouble making brother Kyle, and officially ending her secret trist with Kelly.",
+      "small_transcript": "When Jed announces his intention to run for governor of Texas, Margot gets to work cleaning up her various potential scandals, including paying off her poor troublemaking brother Kyle and officially ending her secret trist with Callie.",
+      "medium_words": [
+        {
+          "word": "When",
+          "start": 0.0,
+          "end": 0.32
+        },
+        {
+          "word": "Jed",
+          "start": 0.32,
+          "end": 0.6
+        },
+        {
+          "word": "announces",
+          "start": 0.6,
+          "end": 1.1
+        },
+        {
+          "word": "his",
+          "start": 1.1,
+          "end": 1.28
+        },
+        {
+          "word": "intention",
+          "start": 1.28,
+          "end": 1.56
+        },
+        {
+          "word": "to",
+          "start": 1.56,
+          "end": 1.88
+        },
+        {
+          "word": "run",
+          "start": 1.88,
+          "end": 2.14
+        },
+        {
+          "word": "for",
+          "start": 2.14,
+          "end": 2.3
+        },
+        {
+          "word": "governor",
+          "start": 2.3,
+          "end": 2.62
+        },
+        {
+          "word": "of",
+          "start": 2.62,
+          "end": 2.8
+        },
+        {
+          "word": "Texas,",
+          "start": 2.8,
+          "end": 3.18
+        },
+        {
+          "word": "Margot",
+          "start": 3.6,
+          "end": 3.88
+        },
+        {
+          "word": "gets",
+          "start": 3.88,
+          "end": 4.06
+        },
+        {
+          "word": "to",
+          "start": 4.06,
+          "end": 4.28
+        },
+        {
+          "word": "work",
+          "start": 4.28,
+          "end": 4.4
+        },
+        {
+          "word": "cleaning",
+          "start": 4.4,
+          "end": 4.74
+        },
+        {
+          "word": "up",
+          "start": 4.74,
+          "end": 4.98
+        },
+        {
+          "word": "her",
+          "start": 4.98,
+          "end": 5.1
+        },
+        {
+          "word": "various",
+          "start": 5.1,
+          "end": 5.52
+        },
+        {
+          "word": "potential",
+          "start": 5.52,
+          "end": 5.88
+        },
+        {
+          "word": "scandals,",
+          "start": 5.88,
+          "end": 6.84
+        },
+        {
+          "word": "including",
+          "start": 6.96,
+          "end": 7.32
+        },
+        {
+          "word": "paying",
+          "start": 7.32,
+          "end": 7.64
+        },
+        {
+          "word": "off",
+          "start": 7.64,
+          "end": 7.98
+        },
+        {
+          "word": "her",
+          "start": 7.98,
+          "end": 8.14
+        },
+        {
+          "word": "poor",
+          "start": 8.14,
+          "end": 8.48
+        },
+        {
+          "word": "troublemaking",
+          "start": 8.48,
+          "end": 9.1
+        },
+        {
+          "word": "brother",
+          "start": 9.1,
+          "end": 9.4
+        },
+        {
+          "word": "Kyle",
+          "start": 9.4,
+          "end": 9.94
+        },
+        {
+          "word": "and",
+          "start": 9.94,
+          "end": 10.54
+        },
+        {
+          "word": "officially",
+          "start": 10.54,
+          "end": 10.96
+        },
+        {
+          "word": "ending",
+          "start": 10.96,
+          "end": 11.34
+        },
+        {
+          "word": "her",
+          "start": 11.34,
+          "end": 11.6
+        },
+        {
+          "word": "secret",
+          "start": 11.6,
+          "end": 11.96
+        },
+        {
+          "word": "trist",
+          "start": 11.96,
+          "end": 12.56
+        },
+        {
+          "word": "with",
+          "start": 12.56,
+          "end": 12.86
+        },
+        {
+          "word": "Callie.",
+          "start": 12.86,
+          "end": 13.56
+        }
+      ]
+    },
+    {
+      "clip_id": "clip_015",
+      "clip_path": "output_semantic/semantic_scene_015.mp4",
+      "source_start_sec": 115.78,
+      "source_end_sec": 123.44,
+      "duration_sec": 7.66,
+      "word_index_range": [
+        327,
+        347
+      ],
+      "semantic_group_text": "Despite her efforts, a one-eyed investigator begins digging into her past, even confronting her publicly with her old-name Mandy.",
+      "small_transcript": "Despite her efforts, a one-eyed investigator begins digging into her past, even confronting her publicly with her old name, Mandy.",
+      "medium_words": [
+        {
+          "word": "Despite",
+          "start": 0.0,
+          "end": 0.36
+        },
+        {
+          "word": "her",
+          "start": 0.36,
+          "end": 0.7
+        },
+        {
+          "word": "efforts,",
+          "start": 0.7,
+          "end": 1.1
+        },
+        {
+          "word": "a",
+          "start": 1.2,
+          "end": 1.32
+        },
+        {
+          "word": "one",
+          "start": 1.32,
+          "end": 1.62
+        },
+        {
+          "word": "-eyed",
+          "start": 1.62,
+          "end": 1.82
+        },
+        {
+          "word": "investigator",
+          "start": 1.82,
+          "end": 2.42
+        },
+        {
+          "word": "begins",
+          "start": 2.42,
+          "end": 2.76
+        },
+        {
+          "word": "digging",
+          "start": 2.76,
+          "end": 3.1
+        },
+        {
+          "word": "into",
+          "start": 3.1,
+          "end": 3.4
+        },
+        {
+          "word": "her",
+          "start": 3.4,
+          "end": 3.52
+        },
+        {
+          "word": "past,",
+          "start": 3.52,
+          "end": 4.06
+        },
+        {
+          "word": "even",
+          "start": 4.28,
+          "end": 4.48
+        },
+        {
+          "word": "confronting",
+          "start": 4.48,
+          "end": 4.94
+        },
+        {
+          "word": "her",
+          "start": 4.94,
+          "end": 5.14
+        },
+        {
+          "word": "publicly",
+          "start": 5.14,
+          "end": 5.56
+        },
+        {
+          "word": "with",
+          "start": 5.56,
+          "end": 5.88
+        },
+        {
+          "word": "her",
+          "start": 5.88,
+          "end": 6.02
+        },
+        {
+          "word": "old",
+          "start": 6.02,
+          "end": 6.34
+        },
+        {
+          "word": "name,",
+          "start": 6.34,
+          "end": 6.72
+        },
+        {
+          "word": "Mandy.",
+          "start": 6.9,
+          "end": 7.3
+        }
+      ]
+    },
+    {
+      "clip_id": "clip_016",
+      "clip_path": "output_semantic/semantic_scene_016.mp4",
+      "source_start_sec": 123.44,
+      "source_end_sec": 131.12,
+      "duration_sec": 7.68,
+      "word_index_range": [
+        348,
+        369
+      ],
+      "semantic_group_text": "When Sophie spends a night of partying and drinking with Margot, the pair share their first kiss before Sophie completely blacks out.",
+      "small_transcript": "When Sophie spends a night of partying and drinking with Margot, the pair share their first kiss before Sophie completely blacks out.",
+      "medium_words": [
+        {
+          "word": "When",
+          "start": 0.0,
+          "end": 0.22
+        },
+        {
+          "word": "Sophie",
+          "start": 0.22,
+          "end": 0.64
+        },
+        {
+          "word": "spends",
+          "start": 0.64,
+          "end": 0.98
+        },
+        {
+          "word": "a",
+          "start": 0.98,
+          "end": 1.18
+        },
+        {
+          "word": "night",
+          "start": 1.18,
+          "end": 1.32
+        },
+        {
+          "word": "of",
+          "start": 1.32,
+          "end": 1.44
+        },
+        {
+          "word": "partying",
+          "start": 1.44,
+          "end": 2.0
+        },
+        {
+          "word": "and",
+          "start": 2.0,
+          "end": 2.16
+        },
+        {
+          "word": "drinking",
+          "start": 2.16,
+          "end": 2.42
+        },
+        {
+          "word": "with",
+          "start": 2.42,
+          "end": 2.64
+        },
+        {
+          "word": "Margot,",
+          "start": 2.64,
+          "end": 3.1
+        },
+        {
+          "word": "the",
+          "start": 3.34,
+          "end": 3.42
+        },
+        {
+          "word": "pair",
+          "start": 3.42,
+          "end": 3.64
+        },
+        {
+          "word": "share",
+          "start": 3.64,
+          "end": 3.96
+        },
+        {
+          "word": "their",
+          "start": 3.96,
+          "end": 4.16
+        },
+        {
+          "word": "first",
+          "start": 4.16,
+          "end": 4.46
+        },
+        {
+          "word": "kiss",
+          "start": 4.46,
+          "end": 4.86
+        },
+        {
+          "word": "before",
+          "start": 4.86,
+          "end": 5.3
+        },
+        {
+          "word": "Sophie",
+          "start": 5.3,
+          "end": 5.84
+        },
+        {
+          "word": "completely",
+          "start": 5.84,
+          "end": 6.5
+        },
+        {
+          "word": "blacks",
+          "start": 6.5,
+          "end": 7.02
+        },
+        {
+          "word": "out.",
+          "start": 7.02,
+          "end": 7.46
+        }
+      ]
+    },
+    {
+      "clip_id": "clip_017",
+      "clip_path": "output_semantic/semantic_scene_017.mp4",
+      "source_start_sec": 131.12,
+      "source_end_sec": 139.22,
+      "duration_sec": 8.1,
+      "word_index_range": [
+        370,
+        390
+      ],
+      "semantic_group_text": "The next morning, Abby's body is found dead in the woods, with Sophie's now missing handgun being declared the murder weapon.",
+      "small_transcript": "The next morning, Abby's body is found dead in the woods, with Sophie's now missing handgun being declared the murder weapon.",
+      "medium_words": [
+        {
+          "word": "The",
+          "start": 0.0,
+          "end": 0.26
+        },
+        {
+          "word": "next",
+          "start": 0.26,
+          "end": 0.52
+        },
+        {
+          "word": "morning,",
+          "start": 0.52,
+          "end": 1.04
+        },
+        {
+          "word": "Abby's",
+          "start": 1.18,
+          "end": 1.56
+        },
+        {
+          "word": "body",
+          "start": 1.56,
+          "end": 1.86
+        },
+        {
+          "word": "is",
+          "start": 1.86,
+          "end": 2.12
+        },
+        {
+          "word": "found",
+          "start": 2.12,
+          "end": 2.42
+        },
+        {
+          "word": "dead",
+          "start": 2.42,
+          "end": 2.72
+        },
+        {
+          "word": "in",
+          "start": 2.72,
+          "end": 2.86
+        },
+        {
+          "word": "the",
+          "start": 2.86,
+          "end": 2.96
+        },
+        {
+          "word": "woods,",
+          "start": 2.96,
+          "end": 3.4
+        },
+        {
+          "word": "with",
+          "start": 3.68,
+          "end": 3.86
+        },
+        {
+          "word": "Sophie's",
+          "start": 3.86,
+          "end": 4.54
+        },
+        {
+          "word": "now",
+          "start": 4.54,
+          "end": 4.7
+        },
+        {
+          "word": "missing",
+          "start": 4.7,
+          "end": 4.96
+        },
+        {
+          "word": "handgun",
+          "start": 4.96,
+          "end": 5.64
+        },
+        {
+          "word": "being",
+          "start": 5.64,
+          "end": 6.06
+        },
+        {
+          "word": "declared",
+          "start": 6.06,
+          "end": 6.64
+        },
+        {
+          "word": "the",
+          "start": 6.64,
+          "end": 6.96
+        },
+        {
+          "word": "murder",
+          "start": 6.96,
+          "end": 7.3
+        },
+        {
+          "word": "weapon.",
+          "start": 7.3,
+          "end": 7.76
+        }
+      ]
+    },
+    {
+      "clip_id": "clip_018",
+      "clip_path": "output_semantic/semantic_scene_018.mp4",
+      "source_start_sec": 139.22,
+      "source_end_sec": 150.76,
+      "duration_sec": 11.54,
+      "word_index_range": [
+        391,
+        422
+      ],
+      "semantic_group_text": "Knowing the police are now looking at her as a suspect, Sophie tries to save herself by uncovering Abby's true killer, though her husband Grammarys that she is spiraling and drinking again.",
+      "small_transcript": "Knowing the police are now looking at her as a suspect, Sophie tries to save herself by uncovering Abby's true killer, though her husband Graham worries that she is spiraling and drinking again.",
+      "medium_words": [
+        {
+          "word": "Knowing",
+          "start": 0.0,
+          "end": 0.22
+        },
+        {
+          "word": "the",
+          "start": 0.22,
+          "end": 0.42
+        },
+        {
+          "word": "police",
+          "start": 0.42,
+          "end": 0.76
+        },
+        {
+          "word": "are",
+          "start": 0.76,
+          "end": 0.92
+        },
+        {
+          "word": "now",
+          "start": 0.92,
+          "end": 1.1
+        },
+        {
+          "word": "looking",
+          "start": 1.1,
+          "end": 1.36
+        },
+        {
+          "word": "at",
+          "start": 1.36,
+          "end": 1.58
+        },
+        {
+          "word": "her",
+          "start": 1.58,
+          "end": 1.72
+        },
+        {
+          "word": "as",
+          "start": 1.72,
+          "end": 1.86
+        },
+        {
+          "word": "a",
+          "start": 1.86,
+          "end": 1.96
+        },
+        {
+          "word": "suspect,",
+          "start": 1.96,
+          "end": 2.42
+        },
+        {
+          "word": "Sophie",
+          "start": 2.86,
+          "end": 3.08
+        },
+        {
+          "word": "tries",
+          "start": 3.08,
+          "end": 3.44
+        },
+        {
+          "word": "to",
+          "start": 3.44,
+          "end": 3.64
+        },
+        {
+          "word": "save",
+          "start": 3.64,
+          "end": 3.92
+        },
+        {
+          "word": "herself",
+          "start": 3.92,
+          "end": 4.34
+        },
+        {
+          "word": "by",
+          "start": 4.34,
+          "end": 4.68
+        },
+        {
+          "word": "uncovering",
+          "start": 4.68,
+          "end": 5.36
+        },
+        {
+          "word": "Abby's",
+          "start": 5.36,
+          "end": 5.8
+        },
+        {
+          "word": "true",
+          "start": 5.8,
+          "end": 6.06
+        },
+        {
+          "word": "killer,",
+          "start": 6.06,
+          "end": 6.56
+        },
+        {
+          "word": "though",
+          "start": 6.88,
+          "end": 7.08
+        },
+        {
+          "word": "her",
+          "start": 7.08,
+          "end": 7.32
+        },
+        {
+          "word": "husband",
+          "start": 7.32,
+          "end": 7.64
+        },
+        {
+          "word": "Graham",
+          "start": 7.64,
+          "end": 8.06
+        },
+        {
+          "word": "worries",
+          "start": 8.06,
+          "end": 8.52
+        },
+        {
+          "word": "that",
+          "start": 8.52,
+          "end": 8.76
+        },
+        {
+          "word": "she",
+          "start": 8.76,
+          "end": 8.96
+        },
+        {
+          "word": "is",
+          "start": 8.96,
+          "end": 9.08
+        },
+        {
+          "word": "spiraling",
+          "start": 9.08,
+          "end": 9.82
+        },
+        {
+          "word": "and",
+          "start": 9.82,
+          "end": 10.22
+        },
+        {
+          "word": "drinking",
+          "start": 10.22,
+          "end": 10.7
+        },
+        {
+          "word": "again.",
+          "start": 10.7,
+          "end": 11.18
+        }
+      ]
+    },
+    {
+      "clip_id": "clip_019",
+      "clip_path": "output_semantic/semantic_scene_019.mp4",
+      "source_start_sec": 150.76,
+      "source_end_sec": 159.46,
+      "duration_sec": 8.7,
+      "word_index_range": [
+        423,
+        444
+      ],
+      "semantic_group_text": "And so Sophie seeks comfort in Margot, leading to the pair sleeping together, helping to lead the police investigation is Deputy Salazar.",
+      "small_transcript": "and so Sophie seeks comfort in Margo, leading to the pair sleeping together. Helping to lead the police investigation is Deputy Salazar.",
+      "medium_words": [
+        {
+          "word": "and",
+          "start": 0.0,
+          "end": 0.24
+        },
+        {
+          "word": "so",
+          "start": 0.24,
+          "end": 0.66
+        },
+        {
+          "word": "Sophie",
+          "start": 0.66,
+          "end": 1.1
+        },
+        {
+          "word": "seeks",
+          "start": 1.1,
+          "end": 1.36
+        },
+        {
+          "word": "comfort",
+          "start": 1.36,
+          "end": 1.74
+        },
+        {
+          "word": "in",
+          "start": 1.74,
+          "end": 1.94
+        },
+        {
+          "word": "Margo,",
+          "start": 1.94,
+          "end": 2.42
+        },
+        {
+          "word": "leading",
+          "start": 2.76,
+          "end": 2.98
+        },
+        {
+          "word": "to",
+          "start": 2.98,
+          "end": 3.18
+        },
+        {
+          "word": "the",
+          "start": 3.18,
+          "end": 3.34
+        },
+        {
+          "word": "pair",
+          "start": 3.34,
+          "end": 3.62
+        },
+        {
+          "word": "sleeping",
+          "start": 3.62,
+          "end": 4.16
+        },
+        {
+          "word": "together.",
+          "start": 4.16,
+          "end": 4.7
+        },
+        {
+          "word": "Helping",
+          "start": 4.96,
+          "end": 5.28
+        },
+        {
+          "word": "to",
+          "start": 5.28,
+          "end": 5.46
+        },
+        {
+          "word": "lead",
+          "start": 5.46,
+          "end": 5.68
+        },
+        {
+          "word": "the",
+          "start": 5.68,
+          "end": 5.82
+        },
+        {
+          "word": "police",
+          "start": 5.82,
+          "end": 6.02
+        },
+        {
+          "word": "investigation",
+          "start": 6.02,
+          "end": 6.8
+        },
+        {
+          "word": "is",
+          "start": 6.8,
+          "end": 7.22
+        },
+        {
+          "word": "Deputy",
+          "start": 7.22,
+          "end": 7.68
+        },
+        {
+          "word": "Salazar.",
+          "start": 7.68,
+          "end": 8.46
+        }
+      ]
+    },
+    {
+      "clip_id": "clip_020",
+      "clip_path": "output_semantic/semantic_scene_020.mp4",
+      "source_start_sec": 159.46,
+      "source_end_sec": 166.87,
+      "duration_sec": 7.41,
+      "word_index_range": [
+        445,
+        465
+      ],
+      "semantic_group_text": "Who has recently returned to work after being injured while trying and failing to find a missing teenager named Casey Crummel.",
+      "small_transcript": "who has recently returned to work after being injured while trying and failing to find a missing teenager named Casey Krummel.",
+      "medium_words": [
+        {
+          "word": "who",
+          "start": 0.0,
+          "end": 0.28
+        },
+        {
+          "word": "has",
+          "start": 0.28,
+          "end": 0.6
+        },
+        {
+          "word": "recently",
+          "start": 0.6,
+          "end": 1.02
+        },
+        {
+          "word": "returned",
+          "start": 1.02,
+          "end": 1.4
+        },
+        {
+          "word": "to",
+          "start": 1.4,
+          "end": 1.62
+        },
+        {
+          "word": "work",
+          "start": 1.62,
+          "end": 1.84
+        },
+        {
+          "word": "after",
+          "start": 1.84,
+          "end": 2.24
+        },
+        {
+          "word": "being",
+          "start": 2.24,
+          "end": 2.52
+        },
+        {
+          "word": "injured",
+          "start": 2.52,
+          "end": 2.96
+        },
+        {
+          "word": "while",
+          "start": 2.96,
+          "end": 3.28
+        },
+        {
+          "word": "trying",
+          "start": 3.28,
+          "end": 3.68
+        },
+        {
+          "word": "and",
+          "start": 3.68,
+          "end": 3.86
+        },
+        {
+          "word": "failing",
+          "start": 3.86,
+          "end": 4.1
+        },
+        {
+          "word": "to",
+          "start": 4.1,
+          "end": 4.36
+        },
+        {
+          "word": "find",
+          "start": 4.36,
+          "end": 4.54
+        },
+        {
+          "word": "a",
+          "start": 4.54,
+          "end": 4.68
+        },
+        {
+          "word": "missing",
+          "start": 4.68,
+          "end": 4.88
+        },
+        {
+          "word": "teenager",
+          "start": 4.88,
+          "end": 5.52
+        },
+        {
+          "word": "named",
+          "start": 5.52,
+          "end": 5.92
+        },
+        {
+          "word": "Casey",
+          "start": 5.92,
+          "end": 6.4
+        },
+        {
+          "word": "Krummel.",
+          "start": 6.4,
+          "end": 7.16
+        }
+      ]
+    },
+    {
+      "clip_id": "clip_021",
+      "clip_path": "output_semantic/semantic_scene_021.mp4",
+      "source_start_sec": 166.87,
+      "source_end_sec": 176.51,
+      "duration_sec": 9.64,
+      "word_index_range": [
+        466,
+        487
+      ],
+      "semantic_group_text": "Despite her colleagues focusing their attention on Sophie's Abby's killer, Salazar grows suspicious of Jill, the possessive mother of Abby's boyfriend Brad.",
+      "small_transcript": "Despite her colleagues focusing their attention on Sophie as Abby's killer, Salazar grows suspicious of Jill, the possessive mother of Abby's boyfriend Brad.",
+      "medium_words": [
+        {
+          "word": "Despite",
+          "start": 0.0,
+          "end": 0.26
+        },
+        {
+          "word": "her",
+          "start": 0.26,
+          "end": 0.48
+        },
+        {
+          "word": "colleagues",
+          "start": 0.48,
+          "end": 0.96
+        },
+        {
+          "word": "focusing",
+          "start": 0.96,
+          "end": 1.44
+        },
+        {
+          "word": "their",
+          "start": 1.44,
+          "end": 1.7
+        },
+        {
+          "word": "attention",
+          "start": 1.7,
+          "end": 2.04
+        },
+        {
+          "word": "on",
+          "start": 2.04,
+          "end": 2.26
+        },
+        {
+          "word": "Sophie",
+          "start": 2.26,
+          "end": 2.7
+        },
+        {
+          "word": "as",
+          "start": 2.7,
+          "end": 2.96
+        },
+        {
+          "word": "Abby's",
+          "start": 2.96,
+          "end": 3.36
+        },
+        {
+          "word": "killer,",
+          "start": 3.36,
+          "end": 3.68
+        },
+        {
+          "word": "Salazar",
+          "start": 4.02,
+          "end": 4.5
+        },
+        {
+          "word": "grows",
+          "start": 4.5,
+          "end": 4.74
+        },
+        {
+          "word": "suspicious",
+          "start": 4.74,
+          "end": 5.3
+        },
+        {
+          "word": "of",
+          "start": 5.3,
+          "end": 5.56
+        },
+        {
+          "word": "Jill,",
+          "start": 5.56,
+          "end": 5.92
+        },
+        {
+          "word": "the",
+          "start": 6.34,
+          "end": 6.36
+        },
+        {
+          "word": "possessive",
+          "start": 6.36,
+          "end": 6.98
+        },
+        {
+          "word": "mother",
+          "start": 6.98,
+          "end": 7.28
+        },
+        {
+          "word": "of",
+          "start": 7.28,
+          "end": 7.74
+        },
+        {
+          "word": "Abby's",
+          "start": 7.74,
+          "end": 8.16
+        },
+        {
+          "word": "boyfriend",
+          "start": 8.16,
+          "end": 8.6
+        },
+        {
+          "word": "Brad.",
+          "start": 8.6,
+          "end": 9.2
+        }
+      ]
+    },
+    {
+      "clip_id": "clip_022",
+      "clip_path": "output_semantic/semantic_scene_022.mp4",
+      "source_start_sec": 176.51,
+      "source_end_sec": 188.8,
+      "duration_sec": 12.29,
+      "word_index_range": [
+        488,
+        526
+      ],
+      "semantic_group_text": "In her own investigation, Sophie learns from the one-eyed man that Margot used to be a poor escort named Mandy, who saw her opportunity at wealth by seducing Jed, and convincing him to divorce his first wife's Vienna.",
+      "small_transcript": "In her own investigation, Sophie learns from the one-eyed man that Margot used to be a poor escort named Mandy, who saw her opportunity at wealth by seducing Jed, and convincing him to divorce his first wife, Sienna.",
+      "medium_words": [
+        {
+          "word": "In",
+          "start": 0.0,
+          "end": 0.2
+        },
+        {
+          "word": "her",
+          "start": 0.2,
+          "end": 0.42
+        },
+        {
+          "word": "own",
+          "start": 0.42,
+          "end": 0.6
+        },
+        {
+          "word": "investigation,",
+          "start": 0.6,
+          "end": 1.2
+        },
+        {
+          "word": "Sophie",
+          "start": 1.62,
+          "end": 1.84
+        },
+        {
+          "word": "learns",
+          "start": 1.84,
+          "end": 2.2
+        },
+        {
+          "word": "from",
+          "start": 2.2,
+          "end": 2.42
+        },
+        {
+          "word": "the",
+          "start": 2.42,
+          "end": 2.58
+        },
+        {
+          "word": "one",
+          "start": 2.58,
+          "end": 2.8
+        },
+        {
+          "word": "-eyed",
+          "start": 2.8,
+          "end": 2.94
+        },
+        {
+          "word": "man",
+          "start": 2.94,
+          "end": 3.32
+        },
+        {
+          "word": "that",
+          "start": 3.32,
+          "end": 3.58
+        },
+        {
+          "word": "Margot",
+          "start": 3.58,
+          "end": 3.96
+        },
+        {
+          "word": "used",
+          "start": 3.96,
+          "end": 4.22
+        },
+        {
+          "word": "to",
+          "start": 4.22,
+          "end": 4.4
+        },
+        {
+          "word": "be",
+          "start": 4.4,
+          "end": 4.54
+        },
+        {
+          "word": "a",
+          "start": 4.54,
+          "end": 4.62
+        },
+        {
+          "word": "poor",
+          "start": 4.62,
+          "end": 4.9
+        },
+        {
+          "word": "escort",
+          "start": 4.9,
+          "end": 5.12
+        },
+        {
+          "word": "named",
+          "start": 5.12,
+          "end": 5.5
+        },
+        {
+          "word": "Mandy,",
+          "start": 5.5,
+          "end": 6.02
+        },
+        {
+          "word": "who",
+          "start": 6.26,
+          "end": 6.38
+        },
+        {
+          "word": "saw",
+          "start": 6.38,
+          "end": 6.72
+        },
+        {
+          "word": "her",
+          "start": 6.72,
+          "end": 6.9
+        },
+        {
+          "word": "opportunity",
+          "start": 6.9,
+          "end": 7.36
+        },
+        {
+          "word": "at",
+          "start": 7.36,
+          "end": 7.58
+        },
+        {
+          "word": "wealth",
+          "start": 7.58,
+          "end": 7.8
+        },
+        {
+          "word": "by",
+          "start": 7.8,
+          "end": 8.08
+        },
+        {
+          "word": "seducing",
+          "start": 8.08,
+          "end": 8.64
+        },
+        {
+          "word": "Jed,",
+          "start": 8.64,
+          "end": 8.98
+        },
+        {
+          "word": "and",
+          "start": 9.32,
+          "end": 9.5
+        },
+        {
+          "word": "convincing",
+          "start": 9.5,
+          "end": 9.92
+        },
+        {
+          "word": "him",
+          "start": 9.92,
+          "end": 10.28
+        },
+        {
+          "word": "to",
+          "start": 10.28,
+          "end": 10.48
+        },
+        {
+          "word": "divorce",
+          "start": 10.48,
+          "end": 10.84
+        },
+        {
+          "word": "his",
+          "start": 10.84,
+          "end": 11.08
+        },
+        {
+          "word": "first",
+          "start": 11.08,
+          "end": 11.32
+        },
+        {
+          "word": "wife,",
+          "start": 11.32,
+          "end": 11.64
+        },
+        {
+          "word": "Sienna.",
+          "start": 11.8,
+          "end": 12.2
+        }
+      ]
+    },
+    {
+      "clip_id": "clip_023",
+      "clip_path": "output_semantic/semantic_scene_023.mp4",
+      "source_start_sec": 188.8,
+      "source_end_sec": 194.7,
+      "duration_sec": 5.9,
+      "word_index_range": [
+        527,
+        547
+      ],
+      "semantic_group_text": "The mega church's youth pastor Pete tells Sophie that Brad had confessed to him that his girlfriend had gotten an abortion.",
+      "small_transcript": "The mega church's youth pastor Pete tells Sophie that Brad had confessed to him that his girlfriend had gotten an abortion",
+      "medium_words": [
+        {
+          "word": "The",
+          "start": 0.0,
+          "end": 0.38
+        },
+        {
+          "word": "mega",
+          "start": 0.38,
+          "end": 0.58
+        },
+        {
+          "word": "church's",
+          "start": 0.58,
+          "end": 1.02
+        },
+        {
+          "word": "youth",
+          "start": 1.02,
+          "end": 1.18
+        },
+        {
+          "word": "pastor",
+          "start": 1.18,
+          "end": 1.46
+        },
+        {
+          "word": "Pete",
+          "start": 1.46,
+          "end": 1.88
+        },
+        {
+          "word": "tells",
+          "start": 1.88,
+          "end": 2.14
+        },
+        {
+          "word": "Sophie",
+          "start": 2.14,
+          "end": 2.54
+        },
+        {
+          "word": "that",
+          "start": 2.54,
+          "end": 2.82
+        },
+        {
+          "word": "Brad",
+          "start": 2.82,
+          "end": 3.04
+        },
+        {
+          "word": "had",
+          "start": 3.04,
+          "end": 3.16
+        },
+        {
+          "word": "confessed",
+          "start": 3.16,
+          "end": 3.4
+        },
+        {
+          "word": "to",
+          "start": 3.4,
+          "end": 3.68
+        },
+        {
+          "word": "him",
+          "start": 3.68,
+          "end": 3.84
+        },
+        {
+          "word": "that",
+          "start": 3.84,
+          "end": 4.0
+        },
+        {
+          "word": "his",
+          "start": 4.0,
+          "end": 4.12
+        },
+        {
+          "word": "girlfriend",
+          "start": 4.12,
+          "end": 4.4
+        },
+        {
+          "word": "had",
+          "start": 4.4,
+          "end": 4.66
+        },
+        {
+          "word": "gotten",
+          "start": 4.66,
+          "end": 4.92
+        },
+        {
+          "word": "an",
+          "start": 4.92,
+          "end": 5.1
+        },
+        {
+          "word": "abortion",
+          "start": 5.1,
+          "end": 5.38
+        }
+      ]
+    },
+    {
+      "clip_id": "clip_024",
+      "clip_path": "output_semantic/semantic_scene_024.mp4",
+      "source_start_sec": 194.7,
+      "source_end_sec": 202.62,
+      "duration_sec": 7.92,
+      "word_index_range": [
+        548,
+        573
+      ],
+      "semantic_group_text": "This leads Sophie to believe that Jill had killed Abby due to her possessiveness toward her son and to avoid a scandal at their mega church.",
+      "small_transcript": "This leads Sophie to believe that Jill had killed Abby due to her possessiveness toward her son and to avoid a scandal at their megachurch.",
+      "medium_words": [
+        {
+          "word": "This",
+          "start": 0.0,
+          "end": 0.16
+        },
+        {
+          "word": "leads",
+          "start": 0.16,
+          "end": 0.46
+        },
+        {
+          "word": "Sophie",
+          "start": 0.46,
+          "end": 0.78
+        },
+        {
+          "word": "to",
+          "start": 0.78,
+          "end": 1.04
+        },
+        {
+          "word": "believe",
+          "start": 1.04,
+          "end": 1.34
+        },
+        {
+          "word": "that",
+          "start": 1.34,
+          "end": 1.6
+        },
+        {
+          "word": "Jill",
+          "start": 1.6,
+          "end": 1.84
+        },
+        {
+          "word": "had",
+          "start": 1.84,
+          "end": 2.02
+        },
+        {
+          "word": "killed",
+          "start": 2.02,
+          "end": 2.24
+        },
+        {
+          "word": "Abby",
+          "start": 2.24,
+          "end": 2.6
+        },
+        {
+          "word": "due",
+          "start": 2.6,
+          "end": 2.78
+        },
+        {
+          "word": "to",
+          "start": 2.78,
+          "end": 2.88
+        },
+        {
+          "word": "her",
+          "start": 2.88,
+          "end": 3.0
+        },
+        {
+          "word": "possessiveness",
+          "start": 3.0,
+          "end": 3.56
+        },
+        {
+          "word": "toward",
+          "start": 3.56,
+          "end": 3.84
+        },
+        {
+          "word": "her",
+          "start": 3.84,
+          "end": 4.04
+        },
+        {
+          "word": "son",
+          "start": 4.04,
+          "end": 4.48
+        },
+        {
+          "word": "and",
+          "start": 4.48,
+          "end": 4.96
+        },
+        {
+          "word": "to",
+          "start": 4.96,
+          "end": 5.2
+        },
+        {
+          "word": "avoid",
+          "start": 5.2,
+          "end": 5.46
+        },
+        {
+          "word": "a",
+          "start": 5.46,
+          "end": 5.64
+        },
+        {
+          "word": "scandal",
+          "start": 5.64,
+          "end": 6.14
+        },
+        {
+          "word": "at",
+          "start": 6.14,
+          "end": 6.56
+        },
+        {
+          "word": "their",
+          "start": 6.56,
+          "end": 6.78
+        },
+        {
+          "word": "megachurch.",
+          "start": 6.78,
+          "end": 7.52
+        }
+      ]
+    },
+    {
+      "clip_id": "clip_025",
+      "clip_path": "output_semantic/semantic_scene_025.mp4",
+      "source_start_sec": 202.62,
+      "source_end_sec": 213.3,
+      "duration_sec": 10.68,
+      "word_index_range": [
+        574,
+        604
+      ],
+      "semantic_group_text": "Meanwhile Deputy Salazar learns that not only had Abby called Pete moments before her death, but that the youth pastor had also been fired under suspicious circumstances by his previous church.",
+      "small_transcript": "Meanwhile, Deputy Salazar learns that not only had Abby called Pete moments before her death, but that the youth pastor had also been fired under suspicious circumstances by his previous church.",
+      "medium_words": [
+        {
+          "word": "Meanwhile,",
+          "start": 0.0,
+          "end": 0.32
+        },
+        {
+          "word": "Deputy",
+          "start": 0.44,
+          "end": 0.72
+        },
+        {
+          "word": "Salazar",
+          "start": 0.72,
+          "end": 1.38
+        },
+        {
+          "word": "learns",
+          "start": 1.38,
+          "end": 1.8
+        },
+        {
+          "word": "that",
+          "start": 1.8,
+          "end": 2.04
+        },
+        {
+          "word": "not",
+          "start": 2.04,
+          "end": 2.24
+        },
+        {
+          "word": "only",
+          "start": 2.24,
+          "end": 2.52
+        },
+        {
+          "word": "had",
+          "start": 2.52,
+          "end": 2.78
+        },
+        {
+          "word": "Abby",
+          "start": 2.78,
+          "end": 3.02
+        },
+        {
+          "word": "called",
+          "start": 3.02,
+          "end": 3.3
+        },
+        {
+          "word": "Pete",
+          "start": 3.3,
+          "end": 3.6
+        },
+        {
+          "word": "moments",
+          "start": 3.6,
+          "end": 3.98
+        },
+        {
+          "word": "before",
+          "start": 3.98,
+          "end": 4.28
+        },
+        {
+          "word": "her",
+          "start": 4.28,
+          "end": 4.52
+        },
+        {
+          "word": "death,",
+          "start": 4.52,
+          "end": 4.9
+        },
+        {
+          "word": "but",
+          "start": 5.14,
+          "end": 5.26
+        },
+        {
+          "word": "that",
+          "start": 5.26,
+          "end": 5.46
+        },
+        {
+          "word": "the",
+          "start": 5.46,
+          "end": 5.56
+        },
+        {
+          "word": "youth",
+          "start": 5.56,
+          "end": 5.74
+        },
+        {
+          "word": "pastor",
+          "start": 5.74,
+          "end": 6.2
+        },
+        {
+          "word": "had",
+          "start": 6.2,
+          "end": 6.44
+        },
+        {
+          "word": "also",
+          "start": 6.44,
+          "end": 6.62
+        },
+        {
+          "word": "been",
+          "start": 6.62,
+          "end": 6.84
+        },
+        {
+          "word": "fired",
+          "start": 6.84,
+          "end": 7.18
+        },
+        {
+          "word": "under",
+          "start": 7.18,
+          "end": 7.44
+        },
+        {
+          "word": "suspicious",
+          "start": 7.44,
+          "end": 7.84
+        },
+        {
+          "word": "circumstances",
+          "start": 7.84,
+          "end": 8.6
+        },
+        {
+          "word": "by",
+          "start": 8.6,
+          "end": 9.12
+        },
+        {
+          "word": "his",
+          "start": 9.12,
+          "end": 9.32
+        },
+        {
+          "word": "previous",
+          "start": 9.32,
+          "end": 9.8
+        },
+        {
+          "word": "church.",
+          "start": 9.8,
+          "end": 10.32
+        }
+      ]
+    },
+    {
+      "clip_id": "clip_026",
+      "clip_path": "output_semantic/semantic_scene_026.mp4",
+      "source_start_sec": 213.3,
+      "source_end_sec": 222.55,
+      "duration_sec": 9.25,
+      "word_index_range": [
+        605,
+        630
+      ],
+      "semantic_group_text": "When Salazar goes to question Pete at his home, she discovers that he's in fact a serial abductor of teenage girls, including the missing Casey Crummel.",
+      "small_transcript": "When Salazar goes to question Pete at his home, she discovers that he's in fact a serial abductor of teenage girls, including the missing Casey Cromwell.",
+      "medium_words": [
+        {
+          "word": "When",
+          "start": 0.0,
+          "end": 0.34
+        },
+        {
+          "word": "Salazar",
+          "start": 0.34,
+          "end": 0.9
+        },
+        {
+          "word": "goes",
+          "start": 0.9,
+          "end": 1.14
+        },
+        {
+          "word": "to",
+          "start": 1.14,
+          "end": 1.34
+        },
+        {
+          "word": "question",
+          "start": 1.34,
+          "end": 1.64
+        },
+        {
+          "word": "Pete",
+          "start": 1.64,
+          "end": 1.94
+        },
+        {
+          "word": "at",
+          "start": 1.94,
+          "end": 2.1
+        },
+        {
+          "word": "his",
+          "start": 2.1,
+          "end": 2.24
+        },
+        {
+          "word": "home,",
+          "start": 2.24,
+          "end": 2.48
+        },
+        {
+          "word": "she",
+          "start": 2.74,
+          "end": 2.82
+        },
+        {
+          "word": "discovers",
+          "start": 2.82,
+          "end": 3.18
+        },
+        {
+          "word": "that",
+          "start": 3.18,
+          "end": 3.42
+        },
+        {
+          "word": "he's",
+          "start": 3.42,
+          "end": 3.66
+        },
+        {
+          "word": "in",
+          "start": 3.66,
+          "end": 3.76
+        },
+        {
+          "word": "fact",
+          "start": 3.76,
+          "end": 3.98
+        },
+        {
+          "word": "a",
+          "start": 3.98,
+          "end": 4.16
+        },
+        {
+          "word": "serial",
+          "start": 4.16,
+          "end": 4.52
+        },
+        {
+          "word": "abductor",
+          "start": 4.52,
+          "end": 5.2
+        },
+        {
+          "word": "of",
+          "start": 5.2,
+          "end": 5.36
+        },
+        {
+          "word": "teenage",
+          "start": 5.36,
+          "end": 5.64
+        },
+        {
+          "word": "girls,",
+          "start": 5.64,
+          "end": 6.24
+        },
+        {
+          "word": "including",
+          "start": 6.54,
+          "end": 6.96
+        },
+        {
+          "word": "the",
+          "start": 6.96,
+          "end": 7.24
+        },
+        {
+          "word": "missing",
+          "start": 7.24,
+          "end": 7.66
+        },
+        {
+          "word": "Casey",
+          "start": 7.66,
+          "end": 8.16
+        },
+        {
+          "word": "Cromwell.",
+          "start": 8.16,
+          "end": 8.98
+        }
+      ]
+    },
+    {
+      "clip_id": "clip_027",
+      "clip_path": "output_semantic/semantic_scene_027.mp4",
+      "source_start_sec": 222.55,
+      "source_end_sec": 227.83,
+      "duration_sec": 5.28,
+      "word_index_range": [
+        631,
+        647
+      ],
+      "semantic_group_text": "Pete flees the police, but when he is cornered, he chooses to die instead of being arrested.",
+      "small_transcript": "He flees the police, but when he is cornered, he chooses to die instead of being arrested.",
+      "medium_words": [
+        {
+          "word": "He",
+          "start": 0.0,
+          "end": 0.06
+        },
+        {
+          "word": "flees",
+          "start": 0.06,
+          "end": 0.42
+        },
+        {
+          "word": "the",
+          "start": 0.42,
+          "end": 0.52
+        },
+        {
+          "word": "police,",
+          "start": 0.52,
+          "end": 0.94
+        },
+        {
+          "word": "but",
+          "start": 1.16,
+          "end": 1.24
+        },
+        {
+          "word": "when",
+          "start": 1.24,
+          "end": 1.44
+        },
+        {
+          "word": "he",
+          "start": 1.44,
+          "end": 1.6
+        },
+        {
+          "word": "is",
+          "start": 1.6,
+          "end": 1.7
+        },
+        {
+          "word": "cornered,",
+          "start": 1.7,
+          "end": 2.34
+        },
+        {
+          "word": "he",
+          "start": 2.44,
+          "end": 2.54
+        },
+        {
+          "word": "chooses",
+          "start": 2.54,
+          "end": 2.84
+        },
+        {
+          "word": "to",
+          "start": 2.84,
+          "end": 3.08
+        },
+        {
+          "word": "die",
+          "start": 3.08,
+          "end": 3.46
+        },
+        {
+          "word": "instead",
+          "start": 3.46,
+          "end": 3.94
+        },
+        {
+          "word": "of",
+          "start": 3.94,
+          "end": 4.16
+        },
+        {
+          "word": "being",
+          "start": 4.16,
+          "end": 4.4
+        },
+        {
+          "word": "arrested.",
+          "start": 4.4,
+          "end": 4.84
+        }
+      ]
+    },
+    {
+      "clip_id": "clip_028",
+      "clip_path": "output_semantic/semantic_scene_028.mp4",
+      "source_start_sec": 227.83,
+      "source_end_sec": 233.09,
+      "duration_sec": 5.26,
+      "word_index_range": [
+        648,
+        660
+      ],
+      "semantic_group_text": "In turn, Casey's rescued and Salazar is convinced that Pete had killed Abby.",
+      "small_transcript": "In turn, Casey is rescued and Salazar is convinced that Pete had killed Abby.",
+      "medium_words": [
+        {
+          "word": "In",
+          "start": 0.0,
+          "end": 0.28
+        },
+        {
+          "word": "turn,",
+          "start": 0.28,
+          "end": 0.64
+        },
+        {
+          "word": "Casey",
+          "start": 0.76,
+          "end": 1.12
+        },
+        {
+          "word": "is",
+          "start": 1.12,
+          "end": 1.34
+        },
+        {
+          "word": "rescued",
+          "start": 1.34,
+          "end": 1.76
+        },
+        {
+          "word": "and",
+          "start": 1.76,
+          "end": 2.04
+        },
+        {
+          "word": "Salazar",
+          "start": 2.04,
+          "end": 2.66
+        },
+        {
+          "word": "is",
+          "start": 2.66,
+          "end": 2.84
+        },
+        {
+          "word": "convinced",
+          "start": 2.84,
+          "end": 3.1
+        },
+        {
+          "word": "that",
+          "start": 3.1,
+          "end": 3.46
+        },
+        {
+          "word": "Pete",
+          "start": 3.46,
+          "end": 3.8
+        },
+        {
+          "word": "had",
+          "start": 3.8,
+          "end": 4.1
+        },
+        {
+          "word": "killed",
+          "start": 4.1,
+          "end": 4.48
+        },
+        {
+          "word": "Abby.",
+          "start": 4.48,
+          "end": 4.88
+        }
+      ]
+    },
+    {
+      "clip_id": "clip_029",
+      "clip_path": "output_semantic/semantic_scene_029.mp4",
+      "source_start_sec": 233.09,
+      "source_end_sec": 247.91,
+      "duration_sec": 14.82,
+      "word_index_range": [
+        661,
+        698
+      ],
+      "semantic_group_text": "Instead, Sheriff Johnny R. Sophie, after uncovering hidden camera footage, revealing that she had confronted Abby in the woods, moments before her murder, believing in Sophie's innocence, Margo and Cali team up to confront their prime suspect Jill.",
+      "small_transcript": "Instead, Sheriff Johnny arrests Sophie after uncovering hidden camera footage revealing that she had confronted Abby in the woods, moments before her murder. Believing in Sophie's innocence, Margo and Callie team up to confront their prime suspect Jill.",
+      "medium_words": [
+        {
+          "word": "Instead,",
+          "start": 0.0,
+          "end": 0.48
+        },
+        {
+          "word": "Sheriff",
+          "start": 0.8,
+          "end": 0.98
+        },
+        {
+          "word": "Johnny",
+          "start": 0.98,
+          "end": 1.34
+        },
+        {
+          "word": "arrests",
+          "start": 1.34,
+          "end": 1.68
+        },
+        {
+          "word": "Sophie",
+          "start": 1.68,
+          "end": 2.12
+        },
+        {
+          "word": "after",
+          "start": 2.12,
+          "end": 2.58
+        },
+        {
+          "word": "uncovering",
+          "start": 2.58,
+          "end": 3.24
+        },
+        {
+          "word": "hidden",
+          "start": 3.24,
+          "end": 3.4
+        },
+        {
+          "word": "camera",
+          "start": 3.4,
+          "end": 3.72
+        },
+        {
+          "word": "footage",
+          "start": 3.72,
+          "end": 4.16
+        },
+        {
+          "word": "revealing",
+          "start": 4.16,
+          "end": 4.6
+        },
+        {
+          "word": "that",
+          "start": 4.6,
+          "end": 4.86
+        },
+        {
+          "word": "she",
+          "start": 4.86,
+          "end": 5.0
+        },
+        {
+          "word": "had",
+          "start": 5.0,
+          "end": 5.1
+        },
+        {
+          "word": "confronted",
+          "start": 5.1,
+          "end": 5.44
+        },
+        {
+          "word": "Abby",
+          "start": 5.44,
+          "end": 5.84
+        },
+        {
+          "word": "in",
+          "start": 5.84,
+          "end": 6.08
+        },
+        {
+          "word": "the",
+          "start": 6.08,
+          "end": 6.18
+        },
+        {
+          "word": "woods,",
+          "start": 6.18,
+          "end": 6.6
+        },
+        {
+          "word": "moments",
+          "start": 6.88,
+          "end": 7.22
+        },
+        {
+          "word": "before",
+          "start": 7.22,
+          "end": 7.82
+        },
+        {
+          "word": "her",
+          "start": 7.82,
+          "end": 8.22
+        },
+        {
+          "word": "murder.",
+          "start": 8.22,
+          "end": 8.84
+        },
+        {
+          "word": "Believing",
+          "start": 9.2,
+          "end": 9.6
+        },
+        {
+          "word": "in",
+          "start": 9.6,
+          "end": 9.78
+        },
+        {
+          "word": "Sophie's",
+          "start": 9.78,
+          "end": 10.3
+        },
+        {
+          "word": "innocence,",
+          "start": 10.3,
+          "end": 10.62
+        },
+        {
+          "word": "Margo",
+          "start": 11.04,
+          "end": 11.34
+        },
+        {
+          "word": "and",
+          "start": 11.34,
+          "end": 11.5
+        },
+        {
+          "word": "Callie",
+          "start": 11.5,
+          "end": 11.9
+        },
+        {
+          "word": "team",
+          "start": 11.9,
+          "end": 12.12
+        },
+        {
+          "word": "up",
+          "start": 12.12,
+          "end": 12.28
+        },
+        {
+          "word": "to",
+          "start": 12.28,
+          "end": 12.46
+        },
+        {
+          "word": "confront",
+          "start": 12.46,
+          "end": 12.82
+        },
+        {
+          "word": "their",
+          "start": 12.82,
+          "end": 13.02
+        },
+        {
+          "word": "prime",
+          "start": 13.02,
+          "end": 13.32
+        },
+        {
+          "word": "suspect",
+          "start": 13.32,
+          "end": 13.88
+        },
+        {
+          "word": "Jill.",
+          "start": 13.88,
+          "end": 14.44
+        }
+      ]
+    },
+    {
+      "clip_id": "clip_030",
+      "clip_path": "output_semantic/semantic_scene_030.mp4",
+      "source_start_sec": 247.91,
+      "source_end_sec": 257.72,
+      "duration_sec": 9.81,
+      "word_index_range": [
+        699,
+        729
+      ],
+      "semantic_group_text": "At the same time, Abby's grieving mother star tries to kill Jill a lot of her own suspicions that she was Abby's killer, forcing her to kill star in self defense.",
+      "small_transcript": "At the same time, Abby's grieving mother's star tries to kill Jill out of her own suspicions that she was Abby's killer, forcing her to kill Star in self-defense.",
+      "medium_words": [
+        {
+          "word": "At",
+          "start": 0.0,
+          "end": 0.2
+        },
+        {
+          "word": "the",
+          "start": 0.2,
+          "end": 0.32
+        },
+        {
+          "word": "same",
+          "start": 0.32,
+          "end": 0.62
+        },
+        {
+          "word": "time,",
+          "start": 0.62,
+          "end": 0.98
+        },
+        {
+          "word": "Abby's",
+          "start": 1.1,
+          "end": 1.5
+        },
+        {
+          "word": "grieving",
+          "start": 1.5,
+          "end": 1.76
+        },
+        {
+          "word": "mother's",
+          "start": 1.76,
+          "end": 2.22
+        },
+        {
+          "word": "star",
+          "start": 2.22,
+          "end": 2.52
+        },
+        {
+          "word": "tries",
+          "start": 2.52,
+          "end": 2.88
+        },
+        {
+          "word": "to",
+          "start": 2.88,
+          "end": 3.08
+        },
+        {
+          "word": "kill",
+          "start": 3.08,
+          "end": 3.36
+        },
+        {
+          "word": "Jill",
+          "start": 3.36,
+          "end": 3.68
+        },
+        {
+          "word": "out",
+          "start": 3.68,
+          "end": 3.96
+        },
+        {
+          "word": "of",
+          "start": 3.96,
+          "end": 4.06
+        },
+        {
+          "word": "her",
+          "start": 4.06,
+          "end": 4.2
+        },
+        {
+          "word": "own",
+          "start": 4.2,
+          "end": 4.4
+        },
+        {
+          "word": "suspicions",
+          "start": 4.4,
+          "end": 5.06
+        },
+        {
+          "word": "that",
+          "start": 5.06,
+          "end": 5.24
+        },
+        {
+          "word": "she",
+          "start": 5.24,
+          "end": 5.46
+        },
+        {
+          "word": "was",
+          "start": 5.46,
+          "end": 5.66
+        },
+        {
+          "word": "Abby's",
+          "start": 5.66,
+          "end": 6.12
+        },
+        {
+          "word": "killer,",
+          "start": 6.12,
+          "end": 6.52
+        },
+        {
+          "word": "forcing",
+          "start": 6.8,
+          "end": 7.08
+        },
+        {
+          "word": "her",
+          "start": 7.08,
+          "end": 7.38
+        },
+        {
+          "word": "to",
+          "start": 7.38,
+          "end": 7.52
+        },
+        {
+          "word": "kill",
+          "start": 7.52,
+          "end": 7.72
+        },
+        {
+          "word": "Star",
+          "start": 7.72,
+          "end": 8.16
+        },
+        {
+          "word": "in",
+          "start": 8.16,
+          "end": 8.54
+        },
+        {
+          "word": "self",
+          "start": 8.54,
+          "end": 8.82
+        },
+        {
+          "word": "-defense.",
+          "start": 8.82,
+          "end": 9.36
+        }
+      ]
+    },
+    {
+      "clip_id": "clip_031",
+      "clip_path": "output_semantic/semantic_scene_031.mp4",
+      "source_start_sec": 257.72,
+      "source_end_sec": 265.58,
+      "duration_sec": 7.86,
+      "word_index_range": [
+        730,
+        749
+      ],
+      "semantic_group_text": "When Margo and Cali stumble across this bloody scene, Jill tries to kill Margo, forcing Cali to shoot Jill dead.",
+      "small_transcript": "When Margo and Callie stumble across this bloody scene, Jill tries to kill Margo, forcing Callie to shoot Jill dead.",
+      "medium_words": [
+        {
+          "word": "When",
+          "start": 0.0,
+          "end": 0.18
+        },
+        {
+          "word": "Margo",
+          "start": 0.18,
+          "end": 0.56
+        },
+        {
+          "word": "and",
+          "start": 0.56,
+          "end": 0.72
+        },
+        {
+          "word": "Callie",
+          "start": 0.72,
+          "end": 1.1
+        },
+        {
+          "word": "stumble",
+          "start": 1.1,
+          "end": 1.42
+        },
+        {
+          "word": "across",
+          "start": 1.42,
+          "end": 1.84
+        },
+        {
+          "word": "this",
+          "start": 1.84,
+          "end": 2.18
+        },
+        {
+          "word": "bloody",
+          "start": 2.18,
+          "end": 2.52
+        },
+        {
+          "word": "scene,",
+          "start": 2.52,
+          "end": 2.98
+        },
+        {
+          "word": "Jill",
+          "start": 3.24,
+          "end": 3.38
+        },
+        {
+          "word": "tries",
+          "start": 3.38,
+          "end": 3.72
+        },
+        {
+          "word": "to",
+          "start": 3.72,
+          "end": 3.92
+        },
+        {
+          "word": "kill",
+          "start": 3.92,
+          "end": 4.14
+        },
+        {
+          "word": "Margo,",
+          "start": 4.14,
+          "end": 4.72
+        },
+        {
+          "word": "forcing",
+          "start": 4.96,
+          "end": 5.3
+        },
+        {
+          "word": "Callie",
+          "start": 5.3,
+          "end": 6.0
+        },
+        {
+          "word": "to",
+          "start": 6.0,
+          "end": 6.22
+        },
+        {
+          "word": "shoot",
+          "start": 6.22,
+          "end": 6.6
+        },
+        {
+          "word": "Jill",
+          "start": 6.6,
+          "end": 7.1
+        },
+        {
+          "word": "dead.",
+          "start": 7.1,
+          "end": 7.54
+        }
+      ]
+    },
+    {
+      "clip_id": "clip_032",
+      "clip_path": "output_semantic/semantic_scene_032.mp4",
+      "source_start_sec": 265.58,
+      "source_end_sec": 270.66,
+      "duration_sec": 5.08,
+      "word_index_range": [
+        750,
+        762
+      ],
+      "semantic_group_text": "In the end, Jill is officially declared Abby's killer and Sophie is exonerated.",
+      "small_transcript": "In the end, Jill is officially declared Abby's killer, and Sophie is exonerated.",
+      "medium_words": [
+        {
+          "word": "In",
+          "start": 0.0,
+          "end": 0.26
+        },
+        {
+          "word": "the",
+          "start": 0.26,
+          "end": 0.44
+        },
+        {
+          "word": "end,",
+          "start": 0.44,
+          "end": 0.66
+        },
+        {
+          "word": "Jill",
+          "start": 0.88,
+          "end": 1.0
+        },
+        {
+          "word": "is",
+          "start": 1.0,
+          "end": 1.16
+        },
+        {
+          "word": "officially",
+          "start": 1.16,
+          "end": 1.48
+        },
+        {
+          "word": "declared",
+          "start": 1.48,
+          "end": 1.92
+        },
+        {
+          "word": "Abby's",
+          "start": 1.92,
+          "end": 2.38
+        },
+        {
+          "word": "killer,",
+          "start": 2.38,
+          "end": 2.74
+        },
+        {
+          "word": "and",
+          "start": 3.04,
+          "end": 3.06
+        },
+        {
+          "word": "Sophie",
+          "start": 3.06,
+          "end": 3.54
+        },
+        {
+          "word": "is",
+          "start": 3.54,
+          "end": 3.92
+        },
+        {
+          "word": "exonerated.",
+          "start": 3.92,
+          "end": 4.78
+        }
+      ]
+    },
+    {
+      "clip_id": "clip_033",
+      "clip_path": "output_semantic/semantic_scene_033.mp4",
+      "source_start_sec": 270.66,
+      "source_end_sec": 277.2,
+      "duration_sec": 6.54,
+      "word_index_range": [
+        763,
+        781
+      ],
+      "semantic_group_text": "Shaken by this entire experience, Sophie affirms to Graham that she wants to work on herself and their marriage.",
+      "small_transcript": "Shaken by this entire experience, Sophia firms to Graham that she wants to work on herself and their marriage.",
+      "medium_words": [
+        {
+          "word": "Shaken",
+          "start": 0.0,
+          "end": 0.36
+        },
+        {
+          "word": "by",
+          "start": 0.36,
+          "end": 0.54
+        },
+        {
+          "word": "this",
+          "start": 0.54,
+          "end": 0.74
+        },
+        {
+          "word": "entire",
+          "start": 0.74,
+          "end": 1.06
+        },
+        {
+          "word": "experience,",
+          "start": 1.06,
+          "end": 1.82
+        },
+        {
+          "word": "Sophia",
+          "start": 1.98,
+          "end": 2.34
+        },
+        {
+          "word": "firms",
+          "start": 2.34,
+          "end": 2.72
+        },
+        {
+          "word": "to",
+          "start": 2.72,
+          "end": 2.92
+        },
+        {
+          "word": "Graham",
+          "start": 2.92,
+          "end": 3.26
+        },
+        {
+          "word": "that",
+          "start": 3.26,
+          "end": 3.44
+        },
+        {
+          "word": "she",
+          "start": 3.44,
+          "end": 3.6
+        },
+        {
+          "word": "wants",
+          "start": 3.6,
+          "end": 3.78
+        },
+        {
+          "word": "to",
+          "start": 3.78,
+          "end": 4.0
+        },
+        {
+          "word": "work",
+          "start": 4.0,
+          "end": 4.24
+        },
+        {
+          "word": "on",
+          "start": 4.24,
+          "end": 4.44
+        },
+        {
+          "word": "herself",
+          "start": 4.44,
+          "end": 4.9
+        },
+        {
+          "word": "and",
+          "start": 4.9,
+          "end": 5.44
+        },
+        {
+          "word": "their",
+          "start": 5.44,
+          "end": 5.64
+        },
+        {
+          "word": "marriage.",
+          "start": 5.64,
+          "end": 6.12
+        }
+      ]
+    },
+    {
+      "clip_id": "clip_034",
+      "clip_path": "output_semantic/semantic_scene_034.mp4",
+      "source_start_sec": 277.2,
+      "source_end_sec": 301.48,
+      "duration_sec": 24.28,
+      "word_index_range": [
+        782,
+        858
+      ],
+      "semantic_group_text": "But as she tries to resume her normal life, Sophie discovers that Margo was the girlfriend that Brad had gotten pregnant and not Abby, when Abby found out the drug and Sophie tried to comfort her in the woods before Margo secretly stole her handgun and shot Abby dead to ensure her Margo then got an abortion and sought the help of her brother Kyle and their abs and father to help cover up her deadly act.",
+      "small_transcript": "But as she tries to resume her normal life, Sophie discovers that Margot was the girlfriend that Brad had gotten pregnant, and not Abby. When Abby found out, the drunken Sophie tried to comfort her in the woods before Margot secretly stole her handgun and shot Abby dead to ensure her silence. Margot then got an abortion and sought the help of her brother Kyle and their absent father to help cover up her deadly act.",
+      "medium_words": [
+        {
+          "word": "But",
+          "start": 0.0,
+          "end": 0.18
+        },
+        {
+          "word": "as",
+          "start": 0.18,
+          "end": 0.34
+        },
+        {
+          "word": "she",
+          "start": 0.34,
+          "end": 0.54
+        },
+        {
+          "word": "tries",
+          "start": 0.54,
+          "end": 0.88
+        },
+        {
+          "word": "to",
+          "start": 0.88,
+          "end": 1.08
+        },
+        {
+          "word": "resume",
+          "start": 1.08,
+          "end": 1.4
+        },
+        {
+          "word": "her",
+          "start": 1.4,
+          "end": 1.58
+        },
+        {
+          "word": "normal",
+          "start": 1.58,
+          "end": 1.82
+        },
+        {
+          "word": "life,",
+          "start": 1.82,
+          "end": 2.34
+        },
+        {
+          "word": "Sophie",
+          "start": 2.56,
+          "end": 2.74
+        },
+        {
+          "word": "discovers",
+          "start": 2.74,
+          "end": 3.18
+        },
+        {
+          "word": "that",
+          "start": 3.18,
+          "end": 3.34
+        },
+        {
+          "word": "Margot",
+          "start": 3.34,
+          "end": 3.66
+        },
+        {
+          "word": "was",
+          "start": 3.66,
+          "end": 3.94
+        },
+        {
+          "word": "the",
+          "start": 3.94,
+          "end": 4.12
+        },
+        {
+          "word": "girlfriend",
+          "start": 4.12,
+          "end": 4.38
+        },
+        {
+          "word": "that",
+          "start": 4.38,
+          "end": 4.72
+        },
+        {
+          "word": "Brad",
+          "start": 4.72,
+          "end": 4.94
+        },
+        {
+          "word": "had",
+          "start": 4.94,
+          "end": 5.1
+        },
+        {
+          "word": "gotten",
+          "start": 5.1,
+          "end": 5.28
+        },
+        {
+          "word": "pregnant,",
+          "start": 5.28,
+          "end": 5.74
+        },
+        {
+          "word": "and",
+          "start": 6.2,
+          "end": 6.34
+        },
+        {
+          "word": "not",
+          "start": 6.34,
+          "end": 6.72
+        },
+        {
+          "word": "Abby.",
+          "start": 6.72,
+          "end": 7.38
+        },
+        {
+          "word": "When",
+          "start": 7.68,
+          "end": 7.82
+        },
+        {
+          "word": "Abby",
+          "start": 7.82,
+          "end": 8.02
+        },
+        {
+          "word": "found",
+          "start": 8.02,
+          "end": 8.34
+        },
+        {
+          "word": "out,",
+          "start": 8.34,
+          "end": 8.64
+        },
+        {
+          "word": "the",
+          "start": 8.78,
+          "end": 8.84
+        },
+        {
+          "word": "drunken",
+          "start": 8.84,
+          "end": 9.12
+        },
+        {
+          "word": "Sophie",
+          "start": 9.12,
+          "end": 9.44
+        },
+        {
+          "word": "tried",
+          "start": 9.44,
+          "end": 9.72
+        },
+        {
+          "word": "to",
+          "start": 9.72,
+          "end": 9.84
+        },
+        {
+          "word": "comfort",
+          "start": 9.84,
+          "end": 10.12
+        },
+        {
+          "word": "her",
+          "start": 10.12,
+          "end": 10.34
+        },
+        {
+          "word": "in",
+          "start": 10.34,
+          "end": 10.44
+        },
+        {
+          "word": "the",
+          "start": 10.44,
+          "end": 10.54
+        },
+        {
+          "word": "woods",
+          "start": 10.54,
+          "end": 10.86
+        },
+        {
+          "word": "before",
+          "start": 10.86,
+          "end": 11.22
+        },
+        {
+          "word": "Margot",
+          "start": 11.22,
+          "end": 11.68
+        },
+        {
+          "word": "secretly",
+          "start": 11.68,
+          "end": 12.0
+        },
+        {
+          "word": "stole",
+          "start": 12.0,
+          "end": 12.42
+        },
+        {
+          "word": "her",
+          "start": 12.42,
+          "end": 12.58
+        },
+        {
+          "word": "handgun",
+          "start": 12.58,
+          "end": 13.08
+        },
+        {
+          "word": "and",
+          "start": 13.08,
+          "end": 13.54
+        },
+        {
+          "word": "shot",
+          "start": 13.54,
+          "end": 13.96
+        },
+        {
+          "word": "Abby",
+          "start": 13.96,
+          "end": 14.34
+        },
+        {
+          "word": "dead",
+          "start": 14.34,
+          "end": 14.76
+        },
+        {
+          "word": "to",
+          "start": 14.76,
+          "end": 15.12
+        },
+        {
+          "word": "ensure",
+          "start": 15.12,
+          "end": 15.6
+        },
+        {
+          "word": "her",
+          "start": 15.6,
+          "end": 15.88
+        },
+        {
+          "word": "silence.",
+          "start": 15.88,
+          "end": 16.6
+        },
+        {
+          "word": "Margot",
+          "start": 17.0,
+          "end": 17.44
+        },
+        {
+          "word": "then",
+          "start": 17.44,
+          "end": 17.7
+        },
+        {
+          "word": "got",
+          "start": 17.7,
+          "end": 17.96
+        },
+        {
+          "word": "an",
+          "start": 17.96,
+          "end": 18.06
+        },
+        {
+          "word": "abortion",
+          "start": 18.06,
+          "end": 18.52
+        },
+        {
+          "word": "and",
+          "start": 18.52,
+          "end": 18.82
+        },
+        {
+          "word": "sought",
+          "start": 18.82,
+          "end": 19.06
+        },
+        {
+          "word": "the",
+          "start": 19.06,
+          "end": 19.22
+        },
+        {
+          "word": "help",
+          "start": 19.22,
+          "end": 19.34
+        },
+        {
+          "word": "of",
+          "start": 19.34,
+          "end": 19.5
+        },
+        {
+          "word": "her",
+          "start": 19.5,
+          "end": 19.58
+        },
+        {
+          "word": "brother",
+          "start": 19.58,
+          "end": 19.78
+        },
+        {
+          "word": "Kyle",
+          "start": 19.78,
+          "end": 20.24
+        },
+        {
+          "word": "and",
+          "start": 20.24,
+          "end": 20.56
+        },
+        {
+          "word": "their",
+          "start": 20.56,
+          "end": 20.72
+        },
+        {
+          "word": "absent",
+          "start": 20.72,
+          "end": 21.02
+        },
+        {
+          "word": "father",
+          "start": 21.02,
+          "end": 21.46
+        },
+        {
+          "word": "to",
+          "start": 21.46,
+          "end": 21.78
+        },
+        {
+          "word": "help",
+          "start": 21.78,
+          "end": 21.94
+        },
+        {
+          "word": "cover",
+          "start": 21.94,
+          "end": 22.28
+        },
+        {
+          "word": "up",
+          "start": 22.28,
+          "end": 22.64
+        },
+        {
+          "word": "her",
+          "start": 22.64,
+          "end": 22.84
+        },
+        {
+          "word": "deadly",
+          "start": 22.84,
+          "end": 23.28
+        },
+        {
+          "word": "act.",
+          "start": 23.28,
+          "end": 23.88
+        }
+      ]
+    },
+    {
+      "clip_id": "clip_035",
+      "clip_path": "output_semantic/semantic_scene_035.mp4",
+      "source_start_sec": 301.48,
+      "source_end_sec": 306.23,
+      "duration_sec": 4.75,
+      "word_index_range": [
+        859,
+        872
+      ],
+      "semantic_group_text": "Sophie then reveals her affair with Margo to Graham, who angrily returns to Boston.",
+      "small_transcript": "Kofi then reveals her affair with Margot Graham, who angrily returns to Boston.",
+      "medium_words": [
+        {
+          "word": "Kofi",
+          "start": 0.0,
+          "end": 0.3
+        },
+        {
+          "word": "then",
+          "start": 0.3,
+          "end": 0.4
+        },
+        {
+          "word": "reveals",
+          "start": 0.4,
+          "end": 0.68
+        },
+        {
+          "word": "her",
+          "start": 0.68,
+          "end": 0.9
+        },
+        {
+          "word": "affair",
+          "start": 0.9,
+          "end": 1.1
+        },
+        {
+          "word": "with",
+          "start": 1.1,
+          "end": 1.34
+        },
+        {
+          "word": "Margot",
+          "start": 1.34,
+          "end": 1.72
+        },
+        {
+          "word": "Graham,",
+          "start": 1.72,
+          "end": 2.18
+        },
+        {
+          "word": "who",
+          "start": 2.56,
+          "end": 2.64
+        },
+        {
+          "word": "angrily",
+          "start": 2.64,
+          "end": 3.18
+        },
+        {
+          "word": "returns",
+          "start": 3.18,
+          "end": 3.64
+        },
+        {
+          "word": "to",
+          "start": 3.64,
+          "end": 3.9
+        },
+        {
+          "word": "Boston.",
+          "start": 3.9,
+          "end": 4.2
+        }
+      ]
+    },
+    {
+      "clip_id": "clip_036",
+      "clip_path": "output_semantic/semantic_scene_036.mp4",
+      "source_start_sec": 306.23,
+      "source_end_sec": 312.98,
+      "duration_sec": 6.75,
+      "word_index_range": [
+        873,
+        894
+      ],
+      "semantic_group_text": "Margo reveals her affair with Brad to Jed who kicks her out of their home, forcing her to move in with Kyle.",
+      "small_transcript": "Margo reveals her affair with Brad DeJed, who kicks her out of their home, forcing her to move in with Kyle.",
+      "medium_words": [
+        {
+          "word": "Margo",
+          "start": 0.0,
+          "end": 0.44
+        },
+        {
+          "word": "reveals",
+          "start": 0.44,
+          "end": 0.8
+        },
+        {
+          "word": "her",
+          "start": 0.8,
+          "end": 1.06
+        },
+        {
+          "word": "affair",
+          "start": 1.06,
+          "end": 1.38
+        },
+        {
+          "word": "with",
+          "start": 1.38,
+          "end": 1.58
+        },
+        {
+          "word": "Brad",
+          "start": 1.58,
+          "end": 1.88
+        },
+        {
+          "word": "DeJed,",
+          "start": 1.88,
+          "end": 2.5
+        },
+        {
+          "word": "who",
+          "start": 2.66,
+          "end": 2.78
+        },
+        {
+          "word": "kicks",
+          "start": 2.78,
+          "end": 3.14
+        },
+        {
+          "word": "her",
+          "start": 3.14,
+          "end": 3.38
+        },
+        {
+          "word": "out",
+          "start": 3.38,
+          "end": 3.56
+        },
+        {
+          "word": "of",
+          "start": 3.56,
+          "end": 3.64
+        },
+        {
+          "word": "their",
+          "start": 3.64,
+          "end": 3.8
+        },
+        {
+          "word": "home,",
+          "start": 3.8,
+          "end": 4.2
+        },
+        {
+          "word": "forcing",
+          "start": 4.48,
+          "end": 4.84
+        },
+        {
+          "word": "her",
+          "start": 4.84,
+          "end": 5.04
+        },
+        {
+          "word": "to",
+          "start": 5.04,
+          "end": 5.18
+        },
+        {
+          "word": "move",
+          "start": 5.18,
+          "end": 5.4
+        },
+        {
+          "word": "in",
+          "start": 5.4,
+          "end": 5.68
+        },
+        {
+          "word": "with",
+          "start": 5.68,
+          "end": 5.9
+        },
+        {
+          "word": "Kyle.",
+          "start": 5.9,
+          "end": 6.34
+        }
+      ]
+    },
+    {
+      "clip_id": "clip_037",
+      "clip_path": "output_semantic/semantic_scene_037.mp4",
+      "source_start_sec": 312.98,
+      "source_end_sec": 321.87,
+      "duration_sec": 8.89,
+      "word_index_range": [
+        895,
+        921
+      ],
+      "semantic_group_text": "Conflicted over what to do about Margo, Sophie goes out drinking where she is confronted by Kyle, who threatens her to stay quiet about his sister's actions.",
+      "small_transcript": "Conflicted over what to do about Margo, Sophie goes out drinking where she is confronted by Kyle, who threatens her to stay quiet about his sister's actions.",
+      "medium_words": [
+        {
+          "word": "Conflicted",
+          "start": 0.0,
+          "end": 0.42
+        },
+        {
+          "word": "over",
+          "start": 0.42,
+          "end": 0.62
+        },
+        {
+          "word": "what",
+          "start": 0.62,
+          "end": 0.82
+        },
+        {
+          "word": "to",
+          "start": 0.82,
+          "end": 0.98
+        },
+        {
+          "word": "do",
+          "start": 0.98,
+          "end": 1.16
+        },
+        {
+          "word": "about",
+          "start": 1.16,
+          "end": 1.38
+        },
+        {
+          "word": "Margo,",
+          "start": 1.38,
+          "end": 1.9
+        },
+        {
+          "word": "Sophie",
+          "start": 2.12,
+          "end": 2.34
+        },
+        {
+          "word": "goes",
+          "start": 2.34,
+          "end": 2.58
+        },
+        {
+          "word": "out",
+          "start": 2.58,
+          "end": 2.76
+        },
+        {
+          "word": "drinking",
+          "start": 2.76,
+          "end": 3.16
+        },
+        {
+          "word": "where",
+          "start": 3.16,
+          "end": 3.5
+        },
+        {
+          "word": "she",
+          "start": 3.5,
+          "end": 3.68
+        },
+        {
+          "word": "is",
+          "start": 3.68,
+          "end": 3.78
+        },
+        {
+          "word": "confronted",
+          "start": 3.78,
+          "end": 4.12
+        },
+        {
+          "word": "by",
+          "start": 4.12,
+          "end": 4.42
+        },
+        {
+          "word": "Kyle,",
+          "start": 4.42,
+          "end": 4.84
+        },
+        {
+          "word": "who",
+          "start": 5.14,
+          "end": 5.24
+        },
+        {
+          "word": "threatens",
+          "start": 5.24,
+          "end": 5.56
+        },
+        {
+          "word": "her",
+          "start": 5.56,
+          "end": 5.84
+        },
+        {
+          "word": "to",
+          "start": 5.84,
+          "end": 5.94
+        },
+        {
+          "word": "stay",
+          "start": 5.94,
+          "end": 6.14
+        },
+        {
+          "word": "quiet",
+          "start": 6.14,
+          "end": 6.68
+        },
+        {
+          "word": "about",
+          "start": 6.68,
+          "end": 7.04
+        },
+        {
+          "word": "his",
+          "start": 7.04,
+          "end": 7.34
+        },
+        {
+          "word": "sister's",
+          "start": 7.34,
+          "end": 8.04
+        },
+        {
+          "word": "actions.",
+          "start": 8.04,
+          "end": 8.38
+        }
+      ]
+    },
+    {
+      "clip_id": "clip_038",
+      "clip_path": "output_semantic/semantic_scene_038.mp4",
+      "source_start_sec": 321.87,
+      "source_end_sec": 342.587,
+      "duration_sec": 20.717,
+      "word_index_range": [
+        922,
+        945
+      ],
+      "semantic_group_text": "Left with no other choice, Sophie kills Kyle and disposes of his body, adding another victim to the ever-growing list of Maplebrook murders.",
+      "small_transcript": "Left with no other choice, Sophie kills Kyle and disposes of his body, adding another victim to the ever-growing list of Maplebrook murders.",
+      "medium_words": [
+        {
+          "word": "Left",
+          "start": 0.0,
+          "end": 0.32
+        },
+        {
+          "word": "with",
+          "start": 0.32,
+          "end": 0.66
+        },
+        {
+          "word": "no",
+          "start": 0.66,
+          "end": 0.96
+        },
+        {
+          "word": "other",
+          "start": 0.96,
+          "end": 1.14
+        },
+        {
+          "word": "choice,",
+          "start": 1.14,
+          "end": 1.64
+        },
+        {
+          "word": "Sophie",
+          "start": 1.96,
+          "end": 2.08
+        },
+        {
+          "word": "kills",
+          "start": 2.08,
+          "end": 2.48
+        },
+        {
+          "word": "Kyle",
+          "start": 2.48,
+          "end": 2.9
+        },
+        {
+          "word": "and",
+          "start": 2.9,
+          "end": 3.22
+        },
+        {
+          "word": "disposes",
+          "start": 3.22,
+          "end": 3.7
+        },
+        {
+          "word": "of",
+          "start": 3.7,
+          "end": 3.96
+        },
+        {
+          "word": "his",
+          "start": 3.96,
+          "end": 4.08
+        },
+        {
+          "word": "body,",
+          "start": 4.08,
+          "end": 4.56
+        },
+        {
+          "word": "adding",
+          "start": 4.78,
+          "end": 5.1
+        },
+        {
+          "word": "another",
+          "start": 5.1,
+          "end": 5.64
+        },
+        {
+          "word": "victim",
+          "start": 5.64,
+          "end": 6.2
+        },
+        {
+          "word": "to",
+          "start": 6.2,
+          "end": 6.58
+        },
+        {
+          "word": "the",
+          "start": 6.58,
+          "end": 6.8
+        },
+        {
+          "word": "ever",
+          "start": 6.8,
+          "end": 7.08
+        },
+        {
+          "word": "-growing",
+          "start": 7.08,
+          "end": 7.48
+        },
+        {
+          "word": "list",
+          "start": 7.48,
+          "end": 8.02
+        },
+        {
+          "word": "of",
+          "start": 8.02,
+          "end": 8.4
+        },
+        {
+          "word": "Maplebrook",
+          "start": 8.4,
+          "end": 9.44
+        },
+        {
+          "word": "murders.",
+          "start": 9.44,
+          "end": 10.06
+        }
+      ]
+    }
+  ]
+}
