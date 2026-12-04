@@ -221,6 +221,6 @@ if __name__ == "__main__":
     # if os.path.exists(MANIFEST_FILE):
     #     render_dubbed_video(MANIFEST_FILE, FINAL_VIDEO, style_prompt=COMEDY_STYLE, voice_prompt=VOICE)
     # else:
-        print(f"Error: Could not find '{MANIFEST_FILE}'")
+        # print(f"Error: Could not find '{MANIFEST_FILE}'")
    
     
