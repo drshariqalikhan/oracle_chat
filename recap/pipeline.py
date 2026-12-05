@@ -9,7 +9,7 @@ import clips2newvid
 from dotenv import load_dotenv
 
 # Always loads .env from the same folder as this script, even when run by cron
-load_dotenv(Path(__file__).resolve().parent / ".env")
+load_dotenv(Path(__file__).resolve().parent / ".env", override=True)
 
 def run_pipeline(url):
     # --- Configuration ---
