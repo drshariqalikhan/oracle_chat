@@ -68,6 +68,10 @@ Indexed Transcript:
     return SemanticSplitPlan.model_validate_json(res.choices[0].message.content).clips
 
 def split_video_semantically(input_path, output_dir, api_key, fast_model="tiny", accurate_model="small", llm_model="gemini/gemini-3.1-flash-lite-preview"):
+    api_key = api_key or os.getenv("GEMINI_API_KEY")
+    if not api_key:
+        raise ValueError("GEMINI_API_KEY is missing. Check your .env file.")
+
     os.makedirs(output_dir, exist_ok=True)
     total_dur = float(run_cmd(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "default=noprint_wrappers=1:nokey=1", input_path], capture=True).stdout.strip())
 

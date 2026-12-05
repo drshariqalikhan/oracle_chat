@@ -6,6 +6,10 @@ import sys
 import download_video
 import generate_clips
 import clips2newvid
+from dotenv import load_dotenv
+
+# Always loads .env from the same folder as this script, even when run by cron
+load_dotenv(Path(__file__).resolve().parent / ".env")
 
 def run_pipeline(url):
     # --- Configuration ---
